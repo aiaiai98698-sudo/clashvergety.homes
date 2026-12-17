@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#F3F7FC"/>
+  <rect x="48" y="48" width="1104" height="534" rx="28" fill="#FFFFFF" stroke="#D4E1EF" stroke-width="2"/>
+  <rect x="96" y="102" width="176" height="40" rx="20" fill="#E1EDFC"/>
+  <text x="122" y="128" fill="#2765BB" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="18" font-weight="600">clashvergety.homes</text>
+  <text x="96" y="232" fill="#173557" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="56" font-weight="800">clash订阅云</text>
+  <text x="96" y="298" fill="#2765BB" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="30" font-weight="600">看懂网络订阅，连接每一种使用场景</text>
+  <text x="96" y="366" fill="#617D99" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="22">34 家机场品牌档案 · 28 份多端客户端 · 24 张原始实测截图 · 12 款消费决策工具</text>
+  <g transform="translate(760, 140)">
+    <polygon points="160,30 300,110 160,190 20,110" fill="#E1EDFC" stroke="#2765BB" stroke-width="2"/>
+    <polygon points="160,110 300,190 160,270 20,190" fill="#FFFFFF" stroke="#348B80" stroke-width="2"/>
+    <circle cx="160" cy="110" r="14" fill="#2765BB"/>
+    <circle cx="80" cy="190" r="10" fill="#348B80"/>
+    <circle cx="240" cy="190" r="10" fill="#348B80"/>
+    <circle cx="160" cy="240" r="10" fill="#BE7353"/>
+    <line x1="160" y1="110" x2="80" y2="190" stroke="#2765BB" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="160" y1="110" x2="240" y2="190" stroke="#2765BB" stroke-width="2" stroke-dasharray="5 4"/>
+    <line x1="160" y1="110" x2="160" y2="240" stroke="#348B80" stroke-width="2"/>
+  </g>
+  <text x="96" y="520" fill="#617D99" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="18">独立数据底座 · 透明推广披露 · 原始证据留档 · SEO / GEO / AEO 结构化知识平台</text>
+</svg>

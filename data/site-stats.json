@@ -1,0 +1,23 @@
+{
+  "generatedAt": "2026-12-17",
+  "brandCount": 34,
+  "featuredBrandCount": 15,
+  "historicalBrandCount": 4,
+  "rawPriceTableRowsV22": 231,
+  "structuredPlanCount": 228,
+  "guangsuyunConfirmedPlans": 4,
+  "guangsuyunConflictPlans": 3,
+  "clientCount": 28,
+  "platformCount": 6,
+  "evidenceScreenshotCount": 24,
+  "brandsWithScreenshotCount": 18,
+  "aiToolCount": 45,
+  "freeResourceCount": 48,
+  "shortDramaToolCount": 40,
+  "shortDramaReusedEntities": 17,
+  "graphNodeCount": 107,
+  "graphEdgeCount": 308,
+  "questionCount": 697,
+  "conflictCount": 10,
+  "affiliateLinkCount": 34
+}

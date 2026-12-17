@@ -1,0 +1,102 @@
+[
+  {
+    "conflictId": "cf-guangsuyun-plan-tiers",
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "field": "在售套餐档位（4档 vs 7档）",
+    "sourceA": "主推光速云品牌信息.txt（明确列出极速版 ¥25/月、定制版 ¥680/月、轻量版 ¥99/年、致敬斯诺克147 ¥147一次性共 4 档）",
+    "sourceB": "推广机场品牌清单 V2.2（除上述 4 档外，另保留流光版 ¥34/月、量子版 ¥68/月、无界版 ¥138/月共 7 档记录）",
+    "resolution": "首页与主推固定套餐卡片严格以专项资料确认的 4 档展示（月付→年付→一次性）；V2.2 额外 3 档保留于数据底座并标记为冲突待核实状态，在获得新证据前不擅自认定已下架，亦不作为已确认在售产品推广。",
+    "status": "open_verification_required"
+  },
+  {
+    "conflictId": "cf-kuaili-url-and-sub",
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "field": "注册链接重复 HTTPS 与第三方订阅限制",
+    "sourceA": "V2.2 附录 A 核定入口 `https://work.kuailicloud.cc/#/?code=AiqyM8oG`",
+    "sourceB": "原始文本曾出现重复 `https://https://` 原文；且第三方订阅仅限一次性套餐、年付 30GB 重置周期未明确。",
+    "resolution": "展示与跳转使用修正后单 HTTPS 入口，并在档案明确注明第三方订阅限制与重置周期未知。",
+    "status": "resolved_with_note"
+  },
+  {
+    "conflictId": "cf-breezenet-pricing",
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "field": "详细价表与旧摘要差异",
+    "sourceA": "详细价格表：清风年付 ¥137/年（100GB/月）、月付 ¥27/月（200GB）",
+    "sourceB": "旧摘要记录存在不同入口价口径",
+    "resolution": "以 V2.2 详细价格表优先，旧摘要仅作历史留档；并补充收录 2026-07-19 原始测速截图。",
+    "status": "resolved_with_note"
+  },
+  {
+    "conflictId": "cf-worryfree-client",
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "field": "第三方订阅兼容性冲突",
+    "sourceA": "旧汇总提及第三方订阅",
+    "sourceB": "正文强调专属客户端为主",
+    "resolution": "不自动确认 Clash 通用订阅兼容，标记为“冲突待核实”；补充收录 2026-07-18 测速与流媒体截图。",
+    "status": "open_verification_required"
+  },
+  {
+    "conflictId": "cf-kexinyun-date",
+    "brandId": "kexinyun",
+    "brandName": "可信云",
+    "field": "测速截图完整日历日期",
+    "sourceA": "speedtest-manifest.json 压缩包批次 2026-08-11",
+    "sourceB": "截图底部清晰显示时刻 15:32:35 CST，但完整年月日未清晰呈现",
+    "resolution": "暂按批次记为 2026-08-11 并标注 dateConfidence=date-inferred-from-batch-time-visible-in-image，发布前复核原记录。",
+    "status": "open_verification_required"
+  },
+  {
+    "conflictId": "cf-speedtest-pack-count",
+    "brandId": null,
+    "brandName": "实测资料包（16 vs 18 品牌）",
+    "field": "manifest 清单与目录实际图片数差异",
+    "sourceA": "speedtest-manifest.json 登记 16 家 2026-08-11 PNG 截图",
+    "sourceB": "目录内另含 微风-节点测速实测.png（2026-07-19）及 无忧链接.jpg / 无忧链接2.jpg（2026-07-18）共 3 张补充截图",
+    "resolution": "全部 19 张原始图片保留只读并分类归档：16 家记入 2026-08-11 批次，2 家（3张）记入 2026-07 补充批次。",
+    "status": "resolved_with_note"
+  },
+  {
+    "conflictId": "cf-firefly-billing",
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "field": "96 元年付 vs 原括号按月购买描述",
+    "sourceA": "详细价表为 ¥96/年",
+    "sourceB": "原文括号曾写“按月购买”",
+    "resolution": "采用实际年付口径展示，不作为月付价格误导用户。",
+    "status": "resolved_with_note"
+  },
+  {
+    "conflictId": "cf-roxi-missing-vs-present",
+    "brandId": "roxi",
+    "brandName": "Roxi",
+    "field": "注册地址与 2026 运营记载前后矛盾",
+    "sourceA": "原文件开头提供注册地址、2026 运营记载及邀请码 leon",
+    "sourceB": "末尾缺失列表仍记未获取",
+    "resolution": "保留两处记录，引用已提供注册入口与邀请码但标注现行归属、折扣与年付原价待核验。",
+    "status": "open_verification_required"
+  },
+  {
+    "conflictId": "cf-low-price-yearly-no-extrapolate",
+    "brandId": null,
+    "brandName": "低价年付品牌（大佬云/闪电鼠/云界线/榴莲云/环球梯/神行加速/梯子云）",
+    "field": "近似折算月价不可反推实际年付总额",
+    "sourceA": "部分原资料仅提供近似折算月价",
+    "sourceB": "消费口径禁止无真实总价时反推实付金额",
+    "resolution": "保留原资料表述，按仅年付折算参考口径处理，不反推实付总额且不参与实付月价直接排序。",
+    "status": "resolved_with_note"
+  },
+  {
+    "conflictId": "cf-historical-four-brands",
+    "brandId": null,
+    "brandName": "宇宙云 / 灵动云 / 浪网 / 边缘节点",
+    "field": "历史档案运营与报价时效",
+    "sourceA": "V2.2 原始历史价格表（含灵动云/浪网个别缺失流量行）",
+    "sourceB": "未执行当前在售核验",
+    "resolution": "标记 isHistorical=true，缺失流量置 null，全部排除在现行价格对比榜之外。",
+    "status": "open_verification_required"
+  }
+]

@@ -1,0 +1,643 @@
+{
+  "generatedAt": "2026-12-17",
+  "summary": {
+    "brands": 34,
+    "clients": 28,
+    "aiTools": 45,
+    "freeResources": 48,
+    "shortDramaTools": 40,
+    "shortDramaCrossLibraryReused": 17,
+    "graphNodes": 107,
+    "graphEdges": 308
+  },
+  "brands": [
+    {
+      "entityId": "guangsuyun",
+      "name": "光速云",
+      "canonicalUrl": "/brands/guangsuyun/",
+      "order": 1,
+      "isHistorical": false
+    },
+    {
+      "entityId": "twilight",
+      "name": "暮光加速",
+      "canonicalUrl": "/brands/twilight/",
+      "order": 2,
+      "isHistorical": false
+    },
+    {
+      "entityId": "flycat",
+      "name": "飞猫云",
+      "canonicalUrl": "/brands/flycat/",
+      "order": 3,
+      "isHistorical": false
+    },
+    {
+      "entityId": "breezenet",
+      "name": "微风网络",
+      "canonicalUrl": "/brands/breezenet/",
+      "order": 4,
+      "isHistorical": false
+    },
+    {
+      "entityId": "dalaoyun",
+      "name": "大佬云",
+      "canonicalUrl": "/brands/dalaoyun/",
+      "order": 5,
+      "isHistorical": false
+    },
+    {
+      "entityId": "xingdaomeng",
+      "name": "星岛梦",
+      "canonicalUrl": "/brands/xingdaomeng/",
+      "order": 6,
+      "isHistorical": false
+    },
+    {
+      "entityId": "jilianyun",
+      "name": "极连云",
+      "canonicalUrl": "/brands/jilianyun/",
+      "order": 7,
+      "isHistorical": false
+    },
+    {
+      "entityId": "speedworld",
+      "name": "速界",
+      "canonicalUrl": "/brands/speedworld/",
+      "order": 8,
+      "isHistorical": false
+    },
+    {
+      "entityId": "invisible",
+      "name": "隐形人",
+      "canonicalUrl": "/brands/invisible/",
+      "order": 9,
+      "isHistorical": false
+    },
+    {
+      "entityId": "u1s1",
+      "name": "U1S1",
+      "canonicalUrl": "/brands/u1s1/",
+      "order": 10,
+      "isHistorical": false
+    },
+    {
+      "entityId": "weitu",
+      "name": "唯兔云",
+      "canonicalUrl": "/brands/weitu/",
+      "order": 11,
+      "isHistorical": false
+    },
+    {
+      "entityId": "guangnianti",
+      "name": "光年梯",
+      "canonicalUrl": "/brands/guangnianti/",
+      "order": 12,
+      "isHistorical": false
+    },
+    {
+      "entityId": "kuaili",
+      "name": "快狸",
+      "canonicalUrl": "/brands/kuaili/",
+      "order": 13,
+      "isHistorical": false
+    },
+    {
+      "entityId": "ermaoyun",
+      "name": "二猫云",
+      "canonicalUrl": "/brands/ermaoyun/",
+      "order": 14,
+      "isHistorical": false
+    },
+    {
+      "entityId": "roxi",
+      "name": "Roxi",
+      "canonicalUrl": "/brands/roxi/",
+      "order": 15,
+      "isHistorical": false
+    },
+    {
+      "entityId": "xiaoming-cloud",
+      "name": "小明 Cloud",
+      "canonicalUrl": "/brands/xiaoming-cloud/",
+      "order": 16,
+      "isHistorical": false
+    },
+    {
+      "entityId": "worryfree",
+      "name": "无忧链接",
+      "canonicalUrl": "/brands/worryfree/",
+      "order": 17,
+      "isHistorical": false
+    },
+    {
+      "entityId": "firefly",
+      "name": "Firefly",
+      "canonicalUrl": "/brands/firefly/",
+      "order": 18,
+      "isHistorical": false
+    },
+    {
+      "entityId": "yuzoucloud",
+      "name": "宇宙云",
+      "canonicalUrl": "/brands/yuzoucloud/",
+      "order": 19,
+      "isHistorical": true
+    },
+    {
+      "entityId": "civetnet",
+      "name": "灵猫网络",
+      "canonicalUrl": "/brands/civetnet/",
+      "order": 20,
+      "isHistorical": false
+    },
+    {
+      "entityId": "yifanyun",
+      "name": "一翻云",
+      "canonicalUrl": "/brands/yifanyun/",
+      "order": 21,
+      "isHistorical": false
+    },
+    {
+      "entityId": "sogoyun",
+      "name": "SOGO云",
+      "canonicalUrl": "/brands/sogoyun/",
+      "order": 22,
+      "isHistorical": false
+    },
+    {
+      "entityId": "kexinyun",
+      "name": "可信云",
+      "canonicalUrl": "/brands/kexinyun/",
+      "order": 23,
+      "isHistorical": false
+    },
+    {
+      "entityId": "flashleap",
+      "name": "闪跃",
+      "canonicalUrl": "/brands/flashleap/",
+      "order": 24,
+      "isHistorical": false
+    },
+    {
+      "entityId": "globalcloud",
+      "name": "全球云",
+      "canonicalUrl": "/brands/globalcloud/",
+      "order": 25,
+      "isHistorical": false
+    },
+    {
+      "entityId": "shandianshu",
+      "name": "闪电鼠",
+      "canonicalUrl": "/brands/shandianshu/",
+      "order": 26,
+      "isHistorical": false
+    },
+    {
+      "entityId": "yunjiexian",
+      "name": "云界线",
+      "canonicalUrl": "/brands/yunjiexian/",
+      "order": 27,
+      "isHistorical": false
+    },
+    {
+      "entityId": "liulianyun",
+      "name": "榴莲云",
+      "canonicalUrl": "/brands/liulianyun/",
+      "order": 28,
+      "isHistorical": false
+    },
+    {
+      "entityId": "shenxing",
+      "name": "神行加速",
+      "canonicalUrl": "/brands/shenxing/",
+      "order": 29,
+      "isHistorical": false
+    },
+    {
+      "entityId": "huanqiuti",
+      "name": "环球梯",
+      "canonicalUrl": "/brands/huanqiuti/",
+      "order": 30,
+      "isHistorical": false
+    },
+    {
+      "entityId": "tiziyun",
+      "name": "梯子云",
+      "canonicalUrl": "/brands/tiziyun/",
+      "order": 31,
+      "isHistorical": false
+    },
+    {
+      "entityId": "lingdongcloud",
+      "name": "灵动云",
+      "canonicalUrl": "/brands/lingdongcloud/",
+      "order": 32,
+      "isHistorical": true
+    },
+    {
+      "entityId": "wavenet",
+      "name": "浪网",
+      "canonicalUrl": "/brands/wavenet/",
+      "order": 33,
+      "isHistorical": true
+    },
+    {
+      "entityId": "edgenova",
+      "name": "边缘节点",
+      "canonicalUrl": "/brands/edgenova/",
+      "order": 34,
+      "isHistorical": true
+    }
+  ],
+  "clients": [
+    {
+      "entityId": "clash-verge-rev",
+      "name": "Clash Verge Rev",
+      "canonicalUrl": "/clients/clash-verge-rev/",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ]
+    },
+    {
+      "entityId": "v2rayn",
+      "name": "v2rayN",
+      "canonicalUrl": "/clients/v2rayn/",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ]
+    },
+    {
+      "entityId": "flclash",
+      "name": "FlClash",
+      "canonicalUrl": "/clients/flclash/",
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "linux"
+      ]
+    },
+    {
+      "entityId": "clash-nyanpasu",
+      "name": "Clash Nyanpasu",
+      "canonicalUrl": "/clients/clash-nyanpasu/",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ]
+    },
+    {
+      "entityId": "hiddify",
+      "name": "Hiddify、Hiddify App",
+      "canonicalUrl": "/clients/hiddify/",
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios",
+        "linux"
+      ]
+    },
+    {
+      "entityId": "karing",
+      "name": "Karing",
+      "canonicalUrl": "/clients/karing/",
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios",
+        "linux"
+      ]
+    },
+    {
+      "entityId": "clash-mi",
+      "name": "Clash Mi",
+      "canonicalUrl": "/clients/clash-mi/",
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios",
+        "linux"
+      ]
+    },
+    {
+      "entityId": "clash-party",
+      "name": "Mihomo Party、Clash Party",
+      "canonicalUrl": "/clients/clash-party/",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ]
+    },
+    {
+      "entityId": "v2rayng",
+      "name": "v2rayNG",
+      "canonicalUrl": "/clients/v2rayng/",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "entityId": "clash-meta-for-android",
+      "name": "Clash Meta for Android、CMFA",
+      "canonicalUrl": "/clients/clash-meta-for-android/",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "entityId": "nekobox-android",
+      "name": "NekoBox for Android、NekoBox",
+      "canonicalUrl": "/clients/nekobox-android/",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "entityId": "sing-box-android",
+      "name": "SFA、sing-box for Android",
+      "canonicalUrl": "/clients/sing-box-android/",
+      "platforms": [
+        "android"
+      ]
+    },
+    {
+      "entityId": "shadowrocket",
+      "name": "Shadowrocket、小火箭",
+      "canonicalUrl": "/clients/shadowrocket/",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "entityId": "stash",
+      "name": "Stash",
+      "canonicalUrl": "/clients/stash/",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "entityId": "quantumult-x",
+      "name": "Quantumult X、圈X、圈 X",
+      "canonicalUrl": "/clients/quantumult-x/",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "entityId": "surge-ios",
+      "name": "Surge 5、Surge iOS",
+      "canonicalUrl": "/clients/surge-ios/",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "entityId": "sing-box-ios",
+      "name": "SFI、sing-box（SFI）",
+      "canonicalUrl": "/clients/sing-box-ios/",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "entityId": "streisand",
+      "name": "Streisand",
+      "canonicalUrl": "/clients/streisand/",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "entityId": "potatso",
+      "name": "Potatso",
+      "canonicalUrl": "/clients/potatso/",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "entityId": "oneclick",
+      "name": "OneClick",
+      "canonicalUrl": "/clients/oneclick/",
+      "platforms": [
+        "ios"
+      ]
+    },
+    {
+      "entityId": "surge-mac",
+      "name": "Surge Mac",
+      "canonicalUrl": "/clients/surge-mac/",
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "entityId": "sing-box-macos",
+      "name": "SFM、sing-box for macOS",
+      "canonicalUrl": "/clients/sing-box-macos/",
+      "platforms": [
+        "macos"
+      ]
+    },
+    {
+      "entityId": "v2raya",
+      "name": "v2rayA",
+      "canonicalUrl": "/clients/v2raya/",
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ]
+    },
+    {
+      "entityId": "sing-box-desktop",
+      "name": "sing-box for Desktop、SFW、SFL（名称按发行版核实）",
+      "canonicalUrl": "/clients/sing-box-desktop/",
+      "platforms": [
+        "windows",
+        "linux"
+      ]
+    },
+    {
+      "entityId": "openclash",
+      "name": "OpenClash",
+      "canonicalUrl": "/clients/openclash/",
+      "platforms": [
+        "openwrt"
+      ]
+    },
+    {
+      "entityId": "passwall2",
+      "name": "PassWall2、luci-app-passwall2",
+      "canonicalUrl": "/clients/passwall2/",
+      "platforms": [
+        "openwrt"
+      ]
+    },
+    {
+      "entityId": "nikki",
+      "name": "Nikki、luci-app-nikki",
+      "canonicalUrl": "/clients/nikki/",
+      "platforms": [
+        "openwrt"
+      ]
+    },
+    {
+      "entityId": "homeproxy",
+      "name": "HomeProxy",
+      "canonicalUrl": "/clients/homeproxy/",
+      "platforms": [
+        "openwrt"
+      ]
+    }
+  ],
+  "crossLibraryReuses": [
+    {
+      "shortDramaCode": "SD-001",
+      "name": "ChatGPT",
+      "primaryEntityId": "ai-chatgpt",
+      "reusedFrom": "ai_tools",
+      "canonicalUrl": "/ai/#chatgpt",
+      "shortDramaAnchor": "/ai/short-drama/#sd-chatgpt"
+    },
+    {
+      "shortDramaCode": "SD-002",
+      "name": "Claude",
+      "primaryEntityId": "ai-claude",
+      "reusedFrom": "ai_tools",
+      "canonicalUrl": "/ai/#claude",
+      "shortDramaAnchor": "/ai/short-drama/#sd-claude"
+    },
+    {
+      "shortDramaCode": "SD-003",
+      "name": "Gemini",
+      "primaryEntityId": "ai-gemini",
+      "reusedFrom": "ai_tools",
+      "canonicalUrl": "/ai/#gemini",
+      "shortDramaAnchor": "/ai/short-drama/#sd-gemini"
+    },
+    {
+      "shortDramaCode": "SD-004",
+      "name": "DeepSeek",
+      "primaryEntityId": "ai-deepseek",
+      "reusedFrom": "ai_tools",
+      "canonicalUrl": "/ai/#deepseek",
+      "shortDramaAnchor": "/ai/short-drama/#sd-deepseek"
+    },
+    {
+      "shortDramaCode": "SD-005",
+      "name": "Kimi",
+      "primaryEntityId": "ai-kimi",
+      "reusedFrom": "ai_tools",
+      "canonicalUrl": "/ai/#kimi",
+      "shortDramaAnchor": "/ai/short-drama/#sd-kimi"
+    },
+    {
+      "shortDramaCode": "SD-006",
+      "name": "豆包",
+      "primaryEntityId": "ai-doubao",
+      "reusedFrom": "ai_tools",
+      "canonicalUrl": "/ai/#doubao",
+      "shortDramaAnchor": "/ai/short-drama/#sd-doubao"
+    },
+    {
+      "shortDramaCode": "SD-007",
+      "name": "Midjourney",
+      "primaryEntityId": "ai-midjourney",
+      "reusedFrom": "ai_tools",
+      "canonicalUrl": "/ai/#midjourney",
+      "shortDramaAnchor": "/ai/short-drama/#sd-midjourney"
+    },
+    {
+      "shortDramaCode": "SD-008",
+      "name": "ChatGPT Image",
+      "primaryEntityId": "ai-chatgpt-image",
+      "reusedFrom": "ai_tools",
+      "canonicalUrl": "/ai/#chatgpt-image",
+      "shortDramaAnchor": "/ai/short-drama/#sd-chatgpt-image"
+    },
+    {
+      "shortDramaCode": "SD-009",
+      "name": "Adobe Firefly",
+      "primaryEntityId": "ai-adobe-firefly",
+      "reusedFrom": "ai_tools",
+      "canonicalUrl": "/ai/#adobe-firefly",
+      "shortDramaAnchor": "/ai/short-drama/#sd-firefly"
+    },
+    {
+      "shortDramaCode": "SD-010",
+      "name": "Canva",
+      "primaryEntityId": "ai-canva-ai",
+      "reusedFrom": "ai_tools",
+      "canonicalUrl": "/ai/#canva-ai",
+      "shortDramaAnchor": "/ai/short-drama/#sd-canva"
+    },
+    {
+      "shortDramaCode": "SD-011",
+      "name": "FLUX",
+      "primaryEntityId": "ai-flux",
+      "reusedFrom": "ai_tools",
+      "canonicalUrl": "/ai/#flux",
+      "shortDramaAnchor": "/ai/short-drama/#sd-flux"
+    },
+    {
+      "shortDramaCode": "SD-013",
+      "name": "可灵AI Kling",
+      "primaryEntityId": "ai-kling-ai",
+      "reusedFrom": "ai_tools",
+      "canonicalUrl": "/ai/#kling-ai",
+      "shortDramaAnchor": "/ai/short-drama/#sd-kling"
+    },
+    {
+      "shortDramaCode": "SD-019",
+      "name": "Runway",
+      "primaryEntityId": "ai-runway",
+      "reusedFrom": "ai_tools",
+      "canonicalUrl": "/ai/#runway",
+      "shortDramaAnchor": "/ai/short-drama/#sd-runway"
+    },
+    {
+      "shortDramaCode": "SD-028",
+      "name": "ElevenLabs",
+      "primaryEntityId": "ai-elevenlabs",
+      "reusedFrom": "ai_tools",
+      "canonicalUrl": "/ai/#elevenlabs",
+      "shortDramaAnchor": "/ai/short-drama/#sd-elevenlabs"
+    },
+    {
+      "shortDramaCode": "SD-030",
+      "name": "Suno",
+      "primaryEntityId": "ai-suno",
+      "reusedFrom": "ai_tools",
+      "canonicalUrl": "/ai/#suno",
+      "shortDramaAnchor": "/ai/short-drama/#sd-suno"
+    },
+    {
+      "shortDramaCode": "SD-031",
+      "name": "Udio",
+      "primaryEntityId": "ai-udio",
+      "reusedFrom": "ai_tools",
+      "canonicalUrl": "/ai/#udio",
+      "shortDramaAnchor": "/ai/short-drama/#sd-udio"
+    },
+    {
+      "shortDramaCode": "SD-032",
+      "name": "Audacity",
+      "primaryEntityId": "fr-audacity",
+      "reusedFrom": "free_resources",
+      "canonicalUrl": "/resources/#audacity",
+      "shortDramaAnchor": "/ai/short-drama/#sd-audacity"
+    }
+  ]
+}

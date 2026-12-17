@@ -1,0 +1,490 @@
+[
+  {
+    "brandId": "guangsuyun",
+    "brandName": "光速云",
+    "supportsClash": true,
+    "hasCustomClient": true,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [
+      "VLESS"
+    ],
+    "clientNote": "自研客户端及Clash、Shadowrocket；具体系统及套餐限制需核对",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "twilight",
+    "brandName": "暮光加速",
+    "supportsClash": true,
+    "hasCustomClient": false,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [],
+    "clientNote": "资料列Windows、macOS、iOS、Android、Linux及多设备在线；具体第三方订阅未确认",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "flycat",
+    "brandName": "飞猫云",
+    "supportsClash": true,
+    "hasCustomClient": true,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [],
+    "clientNote": "专属客户端下载登录；第三方订阅政策未明确",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "breezenet",
+    "brandName": "微风网络",
+    "supportsClash": false,
+    "hasCustomClient": false,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [
+      "VLESS"
+    ],
+    "clientNote": "原清单未统一明确具体订阅客户端名单",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "dalaoyun",
+    "brandName": "大佬云",
+    "supportsClash": true,
+    "hasCustomClient": true,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [
+      "VLESS"
+    ],
+    "clientNote": "资料列自研客户端及第三方订阅，具体软件未列",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "xingdaomeng",
+    "brandName": "星岛梦",
+    "supportsClash": true,
+    "hasCustomClient": false,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [],
+    "clientNote": "品牌资料称不限设备，实际同时在线及第三方订阅条件未明",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "jilianyun",
+    "brandName": "极连云",
+    "supportsClash": false,
+    "hasCustomClient": true,
+    "thirdPartyRestricted": false,
+    "status": "custom_client_only_reported",
+    "statusLabel": "资料仅列专属客户端",
+    "protocols": [],
+    "clientNote": "自研客户端与第三方客户端资料，具体软件未明确",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "speedworld",
+    "brandName": "速界",
+    "supportsClash": true,
+    "hasCustomClient": true,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [
+      "VLESS"
+    ],
+    "clientNote": "资料列自研客户端与第三方订阅，具体软件支持待核对",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "invisible",
+    "brandName": "隐形人",
+    "supportsClash": true,
+    "hasCustomClient": true,
+    "thirdPartyRestricted": true,
+    "status": "custom_client_primary",
+    "statusLabel": "以专属客户端为主（通用订阅需核对）",
+    "protocols": [],
+    "clientNote": "原文明确专属客户端，不提供订阅链接",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "u1s1",
+    "brandName": "U1S1",
+    "supportsClash": false,
+    "hasCustomClient": false,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [],
+    "clientNote": "品牌称不限设备同时连接；具体客户端及协议未明确",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "weitu",
+    "brandName": "唯兔云",
+    "supportsClash": false,
+    "hasCustomClient": false,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [
+      "Trojan"
+    ],
+    "clientNote": "品牌称不限设备，具体客户端兼容名单未给出",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "guangnianti",
+    "brandName": "光年梯",
+    "supportsClash": true,
+    "hasCustomClient": true,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [
+      "VLESS"
+    ],
+    "clientNote": "自研客户端与第三方订阅；具体兼容软件需核对",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "kuaili",
+    "brandName": "快狸",
+    "supportsClash": true,
+    "hasCustomClient": true,
+    "thirdPartyRestricted": true,
+    "status": "conditional_onetime_only",
+    "statusLabel": "仅一次性套餐开放第三方订阅",
+    "protocols": [
+      "VLESS"
+    ],
+    "clientNote": "自研客户端；Clash与Shadowrocket仅限一次性订阅，当前无对应一次性价格表",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "ermaoyun",
+    "brandName": "二猫云",
+    "supportsClash": true,
+    "hasCustomClient": true,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [
+      "VLESS"
+    ],
+    "clientNote": "定制客户端；具体通用订阅范围未明确",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "roxi",
+    "brandName": "Roxi",
+    "supportsClash": true,
+    "hasCustomClient": false,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [],
+    "clientNote": "VIP 3台、SVIP 5台、免费1台同时在线；客户端和协议未给出",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "supportsClash": true,
+    "hasCustomClient": false,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [
+      "VLESS"
+    ],
+    "clientNote": "",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "worryfree",
+    "brandName": "无忧链接",
+    "supportsClash": true,
+    "hasCustomClient": true,
+    "thirdPartyRestricted": false,
+    "status": "conflict_unverified",
+    "statusLabel": "资料冲突（待核实）",
+    "protocols": [],
+    "clientNote": "详细正文为专属客户端；旧汇总第三方订阅说法不同",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "firefly",
+    "brandName": "Firefly",
+    "supportsClash": false,
+    "hasCustomClient": true,
+    "thirdPartyRestricted": false,
+    "status": "custom_client_only_reported",
+    "statusLabel": "资料仅列专属客户端",
+    "protocols": [
+      "VLESS"
+    ],
+    "clientNote": "正文注明专属客户端且无订阅；其他宣传称不限客户端，需核对",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "yuzoucloud",
+    "brandName": "宇宙云",
+    "supportsClash": false,
+    "hasCustomClient": false,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [
+      "VLESS"
+    ],
+    "clientNote": "使用方式未提供",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "civetnet",
+    "brandName": "灵猫网络",
+    "supportsClash": false,
+    "hasCustomClient": true,
+    "thirdPartyRestricted": false,
+    "status": "custom_client_only_reported",
+    "statusLabel": "资料仅列专属客户端",
+    "protocols": [],
+    "clientNote": "专属客户端登录，不提供订阅链接",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "yifanyun",
+    "brandName": "一翻云",
+    "supportsClash": false,
+    "hasCustomClient": false,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [
+      "VLESS",
+      "Shadowsocks",
+      "Hysteria 2"
+    ],
+    "clientNote": "具体订阅格式及客户端清单未给出；品牌称不限设备",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "sogoyun",
+    "brandName": "SOGO云",
+    "supportsClash": false,
+    "hasCustomClient": true,
+    "thirdPartyRestricted": false,
+    "status": "custom_client_only_reported",
+    "statusLabel": "资料仅列专属客户端",
+    "protocols": [
+      "VLESS"
+    ],
+    "clientNote": "自研客户端，资料列四大系统及主流软路由；正文注明不提供订阅",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "kexinyun",
+    "brandName": "可信云",
+    "supportsClash": false,
+    "hasCustomClient": false,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [
+      "VLESS"
+    ],
+    "clientNote": "资料列第三方客户端支持，软件名单与自研情况未给",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "flashleap",
+    "brandName": "闪跃",
+    "supportsClash": false,
+    "hasCustomClient": true,
+    "thirdPartyRestricted": false,
+    "status": "custom_client_only_reported",
+    "statusLabel": "资料仅列专属客户端",
+    "protocols": [],
+    "clientNote": "专属客户端登录，不提供订阅链接",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "globalcloud",
+    "brandName": "全球云",
+    "supportsClash": false,
+    "hasCustomClient": true,
+    "thirdPartyRestricted": false,
+    "status": "custom_client_only_reported",
+    "statusLabel": "资料仅列专属客户端",
+    "protocols": [
+      "Shadowsocks",
+      "Trojan"
+    ],
+    "clientNote": "专属客户端，无订阅链接",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "shandianshu",
+    "brandName": "闪电鼠",
+    "supportsClash": true,
+    "hasCustomClient": true,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [
+      "VLESS"
+    ],
+    "clientNote": "自研客户端与第三方订阅；具体软件未知",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "yunjiexian",
+    "brandName": "云界线",
+    "supportsClash": true,
+    "hasCustomClient": true,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [
+      "VLESS"
+    ],
+    "clientNote": "自研客户端及第三方订阅，具体软件未知",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "liulianyun",
+    "brandName": "榴莲云",
+    "supportsClash": true,
+    "hasCustomClient": true,
+    "thirdPartyRestricted": false,
+    "status": "unknown_protocol",
+    "statusLabel": "协议未知（兼容待核实）",
+    "protocols": [],
+    "clientNote": "自研客户端及第三方订阅资料，具体软件未给",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "shenxing",
+    "brandName": "神行加速",
+    "supportsClash": true,
+    "hasCustomClient": true,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [
+      "VLESS"
+    ],
+    "clientNote": "自研客户端与第三方订阅，具体软件未知",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "huanqiuti",
+    "brandName": "环球梯",
+    "supportsClash": true,
+    "hasCustomClient": true,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [
+      "VLESS"
+    ],
+    "clientNote": "自研客户端及第三方订阅，具体软件未知",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "tiziyun",
+    "brandName": "梯子云",
+    "supportsClash": true,
+    "hasCustomClient": true,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [
+      "VLESS"
+    ],
+    "clientNote": "全平台自研客户端与通用订阅，具体软件格式仍待核对",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "lingdongcloud",
+    "brandName": "灵动云",
+    "supportsClash": false,
+    "hasCustomClient": false,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [
+      "VLESS",
+      "Trojan"
+    ],
+    "clientNote": "当前客户端与订阅支持未知",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "wavenet",
+    "brandName": "浪网",
+    "supportsClash": false,
+    "hasCustomClient": false,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [],
+    "clientNote": "客户端、设备与订阅未提供",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  },
+  {
+    "brandId": "edgenova",
+    "brandName": "边缘节点",
+    "supportsClash": false,
+    "hasCustomClient": false,
+    "thirdPartyRestricted": false,
+    "status": "vendor_reported_clash",
+    "statusLabel": "品牌资料支持通用订阅",
+    "protocols": [],
+    "clientNote": "具体客户端、协议、设备条件未给",
+    "verifiedScope": "品牌原始资料记载；实际兼容性须按所购具体套餐与客户端版本核验",
+    "updatedAt": "2026-12-17"
+  }
+]

@@ -1,0 +1,3422 @@
+[
+  {
+    "planId": "guangsuyun-speed-monthly",
+    "brandId": "guangsuyun",
+    "planName": "极速版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-11",
+        "price": 25.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "confirmed_primary",
+        "sourceId": "src-guangsuyun-special"
+      }
+    ]
+  },
+  {
+    "planId": "guangsuyun-custom-monthly",
+    "brandId": "guangsuyun",
+    "planName": "定制版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-11",
+        "price": 680.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "confirmed_primary",
+        "sourceId": "src-guangsuyun-special"
+      }
+    ]
+  },
+  {
+    "planId": "guangsuyun-lite-yearly",
+    "brandId": "guangsuyun",
+    "planName": "轻量版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-11",
+        "price": 99.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "confirmed_primary",
+        "sourceId": "src-guangsuyun-special"
+      }
+    ]
+  },
+  {
+    "planId": "guangsuyun-snooker147-onetime",
+    "brandId": "guangsuyun",
+    "planName": "致敬斯诺克147永久套餐",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-11",
+        "price": 147.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "confirmed_primary",
+        "sourceId": "src-guangsuyun-special"
+      }
+    ]
+  },
+  {
+    "planId": "guangsuyun-liuguang-monthly-v22",
+    "brandId": "guangsuyun",
+    "planName": "流光版（V2.2 历史记录·待核实）",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 34.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "conflict_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "guangsuyun-liangzi-monthly-v22",
+    "brandId": "guangsuyun",
+    "planName": "量子版（V2.2 历史记录·待核实）",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 68.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "conflict_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "guangsuyun-wujie-monthly-v22",
+    "brandId": "guangsuyun",
+    "planName": "无界版（V2.2 历史记录·待核实）",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 138.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "conflict_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "twilight-p1",
+    "brandId": "twilight",
+    "planName": "【暮光·基础版】",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 20.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "twilight-p2",
+    "brandId": "twilight",
+    "planName": "【暮光·标准版】",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 40.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "twilight-p3",
+    "brandId": "twilight",
+    "planName": "【暮光·旗舰版】",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 100.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "twilight-p4",
+    "brandId": "twilight",
+    "planName": "【暮光·至尊版】",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 180.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "twilight-p5",
+    "brandId": "twilight",
+    "planName": "独享私人定制节点",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 600.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "twilight-p6",
+    "brandId": "twilight",
+    "planName": "【暮光·年付轻量版】",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 109.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "twilight-p7",
+    "brandId": "twilight",
+    "planName": "【暮光·不限时轻量包】",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 219.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "twilight-p8",
+    "brandId": "twilight",
+    "planName": "【暮光·不限时标准包】",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 529.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "twilight-p9",
+    "brandId": "twilight",
+    "planName": "【暮光·不限时大容量包】",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 959.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "flycat-p1",
+    "brandId": "flycat",
+    "planName": "飞猫·星耀版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 25.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "flycat-p2",
+    "brandId": "flycat",
+    "planName": "飞猫·星环版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 45.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "flycat-p3",
+    "brandId": "flycat",
+    "planName": "飞猫·银河版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 85.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "flycat-p4",
+    "brandId": "flycat",
+    "planName": "飞猫·宇宙版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 150.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "flycat-p5",
+    "brandId": "flycat",
+    "planName": "飞猫·学生版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 84.0,
+        "currency": "CNY",
+        "billingCycle": "unknown",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "breezenet-p1",
+    "brandId": "breezenet",
+    "planName": "乘风 (Riding)",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 27.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "breezenet-p2",
+    "brandId": "breezenet",
+    "planName": "破风 (Breaking)",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 57.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "breezenet-p3",
+    "brandId": "breezenet",
+    "planName": "御风 (Mastery)",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 127.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "breezenet-p4",
+    "brandId": "breezenet",
+    "planName": "清风 (Breeze)",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 137.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "breezenet-p5",
+    "brandId": "breezenet",
+    "planName": "信风·不限时",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 200.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "breezenet-p6",
+    "brandId": "breezenet",
+    "planName": "长风·不限时",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 370.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "dalaoyun-entry-yearly-ref",
+    "brandId": "dalaoyun",
+    "planName": "入门年付档（基础资料）",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": null,
+        "currency": "CNY",
+        "billingCycle": "yearly_converted_only",
+        "saleStatus": "vendor_reported_partial",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "xingdaomeng-p1",
+    "brandId": "xingdaomeng",
+    "planName": "星岛梦·超量150G",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 25.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "xingdaomeng-p2",
+    "brandId": "xingdaomeng",
+    "planName": "星岛梦·进阶300G",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 50.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "xingdaomeng-p3",
+    "brandId": "xingdaomeng",
+    "planName": "星岛梦·闪光500G",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 70.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "xingdaomeng-p4",
+    "brandId": "xingdaomeng",
+    "planName": "星岛梦·旗舰1T版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 130.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "xingdaomeng-p6",
+    "brandId": "xingdaomeng",
+    "planName": "星岛梦·永久不限时100",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 100.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "xingdaomeng-p7",
+    "brandId": "xingdaomeng",
+    "planName": "星岛梦·永久不限时300",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 300.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "xingdaomeng-p8",
+    "brandId": "xingdaomeng",
+    "planName": "星岛梦·永久不限时1TB",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 600.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "xingdaomeng-p5",
+    "brandId": "xingdaomeng",
+    "planName": "星岛梦·贴心小包",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 96.0,
+        "currency": "CNY",
+        "billingCycle": "unknown",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "jilianyun-entry-monthly",
+    "brandId": "jilianyun",
+    "planName": "入门月付档（基础资料）",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 18.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "speedworld-entry-monthly",
+    "brandId": "speedworld",
+    "planName": "入门月付档（基础资料）",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 25.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "invisible-p1",
+    "brandId": "invisible",
+    "planName": "隐形人 白银纪元",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 24.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "invisible-p2",
+    "brandId": "invisible",
+    "planName": "隐形人 黄金序列",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 48.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "invisible-p3",
+    "brandId": "invisible",
+    "planName": "隐形人 铂金至臻",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 105.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "invisible-p4",
+    "brandId": "invisible",
+    "planName": "隐形人 钻石穹顶",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 185.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "invisible-p5",
+    "brandId": "invisible",
+    "planName": "王者定制版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 680.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "invisible-p6",
+    "brandId": "invisible",
+    "planName": "星耀风暴 365天不熄",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 109.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "invisible-p7",
+    "brandId": "invisible",
+    "planName": "一次性小流量",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 229.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "invisible-p8",
+    "brandId": "invisible",
+    "planName": "一次性标准流量包",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 549.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "invisible-p9",
+    "brandId": "invisible",
+    "planName": "一次性精英流量包",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 1199.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "u1s1-p1",
+    "brandId": "u1s1",
+    "planName": "u1s1·普通人真够了包",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 20.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "u1s1-p2",
+    "brandId": "u1s1",
+    "planName": "u1s1·你以为用不到包",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 40.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "u1s1-p3",
+    "brandId": "u1s1",
+    "planName": "u1s1·瘾大就拉满包",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 100.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "u1s1-p4",
+    "brandId": "u1s1",
+    "planName": "u1s1·我全都要包",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 180.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "u1s1-p5",
+    "brandId": "u1s1",
+    "planName": "u1s1·就是好用包",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 96.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "weitu-p1",
+    "brandId": "weitu",
+    "planName": "唯兔云·节假日限时开启（14.9元）",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 14.9,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "limited_promo_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "weitu-p2",
+    "brandId": "weitu",
+    "planName": "唯兔云·普通版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 19.9,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "weitu-p3",
+    "brandId": "weitu",
+    "planName": "唯兔云·进阶版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 29.9,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "weitu-p4",
+    "brandId": "weitu",
+    "planName": "唯兔云·专业版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 59.9,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "weitu-p5",
+    "brandId": "weitu",
+    "planName": "唯兔云·至尊版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 119.9,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "weitu-p7",
+    "brandId": "weitu",
+    "planName": "唯兔云·年付版限量款",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 79.9,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "limited_promo_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "weitu-p6",
+    "brandId": "weitu",
+    "planName": "唯兔云·年付加强专线",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 120.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "weitu-p8",
+    "brandId": "weitu",
+    "planName": "唯兔云·永久不限时",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 100.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "weitu-p9",
+    "brandId": "weitu",
+    "planName": "唯兔云·永久不限时",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 160.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "weitu-p10",
+    "brandId": "weitu",
+    "planName": "唯兔云·永久不限时",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 340.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "guangnianti-entry-monthly",
+    "brandId": "guangnianti",
+    "planName": "入门月付档（基础资料）",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 18.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "kuaili-p1",
+    "brandId": "kuaili",
+    "planName": "月付50GB档",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 15.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "kuaili-p2",
+    "brandId": "kuaili",
+    "planName": "月付100GB档",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 22.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "kuaili-p3",
+    "brandId": "kuaili",
+    "planName": "月付250GB档",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 35.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "kuaili-p4",
+    "brandId": "kuaili",
+    "planName": "月付500GB档",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 95.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "kuaili-p5",
+    "brandId": "kuaili",
+    "planName": "月付1TB档",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 180.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "kuaili-p6",
+    "brandId": "kuaili",
+    "planName": "年付30GB档",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 120.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "ermaoyun-p4",
+    "brandId": "ermaoyun",
+    "planName": "二猫年付小包",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 89.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "ermaoyun-p1",
+    "brandId": "ermaoyun",
+    "planName": "二猫云·橘猫畅玩版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 40.0,
+        "currency": "CNY",
+        "billingCycle": "unknown",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "ermaoyun-p2",
+    "brandId": "ermaoyun",
+    "planName": "二猫云·牛奶猫尊享版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 80.0,
+        "currency": "CNY",
+        "billingCycle": "unknown",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "ermaoyun-p3",
+    "brandId": "ermaoyun",
+    "planName": "二猫云·黑猫重度用户版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 160.0,
+        "currency": "CNY",
+        "billingCycle": "unknown",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "roxi-p1",
+    "brandId": "roxi",
+    "planName": "VIP 月付",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 18.75,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "roxi-p4",
+    "brandId": "roxi",
+    "planName": "SVIP 月付",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 37.5,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "roxi-p2",
+    "brandId": "roxi",
+    "planName": "VIP 季付",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 51.0,
+        "currency": "CNY",
+        "billingCycle": "quarterly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "roxi-p5",
+    "brandId": "roxi",
+    "planName": "SVIP 季付",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 95.62,
+        "currency": "CNY",
+        "billingCycle": "quarterly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "roxi-p3",
+    "brandId": "roxi",
+    "planName": "VIP 年付",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 180.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "roxi-p6",
+    "brandId": "roxi",
+    "planName": "SVIP 年付",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 360.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "xiaoming-cloud-p1",
+    "brandId": "xiaoming-cloud",
+    "planName": "月付-600G",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 5.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "xiaoming-cloud-p2",
+    "brandId": "xiaoming-cloud",
+    "planName": "月付-1500G",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 7.9,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "xiaoming-cloud-p3",
+    "brandId": "xiaoming-cloud",
+    "planName": "月付-3000G",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 16.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "xiaoming-cloud-p4",
+    "brandId": "xiaoming-cloud",
+    "planName": "365天-600G",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 20.0,
+        "currency": "CNY",
+        "billingCycle": "unknown",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "xiaoming-cloud-p5",
+    "brandId": "xiaoming-cloud",
+    "planName": "365天-2000G",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 40.0,
+        "currency": "CNY",
+        "billingCycle": "unknown",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "worryfree-p1",
+    "brandId": "worryfree",
+    "planName": "舒心链接",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 19.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "worryfree-p2",
+    "brandId": "worryfree",
+    "planName": "省心链接",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 33.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "worryfree-p3",
+    "brandId": "worryfree",
+    "planName": "随心链接",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 77.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "worryfree-p4",
+    "brandId": "worryfree",
+    "planName": "忘忧链接",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 117.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "worryfree-p5",
+    "brandId": "worryfree",
+    "planName": "MINI链接",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 79.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "worryfree-p6",
+    "brandId": "worryfree",
+    "planName": "100G永久不限时 无忧链接",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 108.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "worryfree-p7",
+    "brandId": "worryfree",
+    "planName": "300G永久不限时 无忧链接",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 298.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p1",
+    "brandId": "firefly",
+    "planName": "Firefly Lite",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 25.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p2",
+    "brandId": "firefly",
+    "planName": "Firefly Plus",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 45.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p3",
+    "brandId": "firefly",
+    "planName": "Firefly Blaze",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 85.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p4",
+    "brandId": "firefly",
+    "planName": "Firefly Nova",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 150.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p7",
+    "brandId": "firefly",
+    "planName": "Firefly Lite",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 67.0,
+        "currency": "CNY",
+        "billingCycle": "quarterly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p8",
+    "brandId": "firefly",
+    "planName": "Firefly Plus",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 121.0,
+        "currency": "CNY",
+        "billingCycle": "quarterly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p9",
+    "brandId": "firefly",
+    "planName": "Firefly Blaze",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 229.0,
+        "currency": "CNY",
+        "billingCycle": "quarterly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p10",
+    "brandId": "firefly",
+    "planName": "Firefly Nova",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 400.0,
+        "currency": "CNY",
+        "billingCycle": "quarterly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p11",
+    "brandId": "firefly",
+    "planName": "Firefly Lite",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 127.0,
+        "currency": "CNY",
+        "billingCycle": "semiannual",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p12",
+    "brandId": "firefly",
+    "planName": "Firefly Plus",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 229.0,
+        "currency": "CNY",
+        "billingCycle": "semiannual",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p13",
+    "brandId": "firefly",
+    "planName": "Firefly Blaze",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 433.0,
+        "currency": "CNY",
+        "billingCycle": "semiannual",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p14",
+    "brandId": "firefly",
+    "planName": "Firefly Nova",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 750.0,
+        "currency": "CNY",
+        "billingCycle": "semiannual",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p5",
+    "brandId": "firefly",
+    "planName": "Firefly 年付版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 96.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p15",
+    "brandId": "firefly",
+    "planName": "Firefly Lite",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 240.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p16",
+    "brandId": "firefly",
+    "planName": "Firefly Plus",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 432.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p17",
+    "brandId": "firefly",
+    "planName": "Firefly Blaze",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 816.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p18",
+    "brandId": "firefly",
+    "planName": "Firefly Nova",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 1360.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p19",
+    "brandId": "firefly",
+    "planName": "Firefly Lite",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 420.0,
+        "currency": "CNY",
+        "billingCycle": "biennial",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p20",
+    "brandId": "firefly",
+    "planName": "Firefly Plus",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 756.0,
+        "currency": "CNY",
+        "billingCycle": "biennial",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p21",
+    "brandId": "firefly",
+    "planName": "Firefly Blaze",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 1428.0,
+        "currency": "CNY",
+        "billingCycle": "biennial",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p22",
+    "brandId": "firefly",
+    "planName": "Firefly Nova",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 2399.0,
+        "currency": "CNY",
+        "billingCycle": "biennial",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p23",
+    "brandId": "firefly",
+    "planName": "Firefly Lite",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 540.0,
+        "currency": "CNY",
+        "billingCycle": "triennial",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p24",
+    "brandId": "firefly",
+    "planName": "Firefly Plus",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 972.0,
+        "currency": "CNY",
+        "billingCycle": "triennial",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p25",
+    "brandId": "firefly",
+    "planName": "Firefly Blaze",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 1836.0,
+        "currency": "CNY",
+        "billingCycle": "triennial",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p26",
+    "brandId": "firefly",
+    "planName": "Firefly Nova",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 3119.0,
+        "currency": "CNY",
+        "billingCycle": "triennial",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "firefly-p6",
+    "brandId": "firefly",
+    "planName": "Firefly 不限时",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 100.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "yuzoucloud-entry-yearly-hist",
+    "brandId": "yuzoucloud",
+    "planName": "历史年付入门记录",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 96.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "civetnet-p1",
+    "brandId": "civetnet",
+    "planName": "灵猫·月付Small",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 25.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "civetnet-p2",
+    "brandId": "civetnet",
+    "planName": "灵猫·月付Big",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 45.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "civetnet-p3",
+    "brandId": "civetnet",
+    "planName": "灵猫·季付Big",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 125.0,
+        "currency": "CNY",
+        "billingCycle": "quarterly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "civetnet-p4",
+    "brandId": "civetnet",
+    "planName": "灵猫·年付小包",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 85.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "civetnet-p5",
+    "brandId": "civetnet",
+    "planName": "灵猫·年付Small",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 195.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "civetnet-p6",
+    "brandId": "civetnet",
+    "planName": "灵猫·年付Big",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 295.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "yifanyun-p1",
+    "brandId": "yifanyun",
+    "planName": "轻享版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 20.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "yifanyun-p2",
+    "brandId": "yifanyun",
+    "planName": "舒享版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 35.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "yifanyun-p3",
+    "brandId": "yifanyun",
+    "planName": "尊享版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 55.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "yifanyun-p4",
+    "brandId": "yifanyun",
+    "planName": "极致版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 95.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "yifanyun-p5",
+    "brandId": "yifanyun",
+    "planName": "98¥·年付小包",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 98.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "yifanyun-p6",
+    "brandId": "yifanyun",
+    "planName": "轻享版·不限时包",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 100.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "yifanyun-p7",
+    "brandId": "yifanyun",
+    "planName": "舒享版·不限时包",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 200.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "yifanyun-p8",
+    "brandId": "yifanyun",
+    "planName": "尊享版·不限时包",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 400.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "sogoyun-p1",
+    "brandId": "sogoyun",
+    "planName": "基础版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 25.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "sogoyun-p2",
+    "brandId": "sogoyun",
+    "planName": "优选版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 45.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "sogoyun-p3",
+    "brandId": "sogoyun",
+    "planName": "强化版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 80.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "sogoyun-p4",
+    "brandId": "sogoyun",
+    "planName": "顶配版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 150.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "sogoyun-p5",
+    "brandId": "sogoyun",
+    "planName": "小包-年付版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 98.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "sogoyun-p6",
+    "brandId": "sogoyun",
+    "planName": "SOGO基础餐不限时版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 120.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "sogoyun-p7",
+    "brandId": "sogoyun",
+    "planName": "SOGO优选餐不限时版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 220.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "sogoyun-p8",
+    "brandId": "sogoyun",
+    "planName": "SOGO强化餐不限时版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 450.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "sogoyun-p9",
+    "brandId": "sogoyun",
+    "planName": "SOGO至尊餐不限时版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 850.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "kexinyun-entry-monthly",
+    "brandId": "kexinyun",
+    "planName": "入门月付档（基础资料）",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 25.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "flashleap-p1",
+    "brandId": "flashleap",
+    "planName": "闪动 (Flicker)",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 24.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "flashleap-p2",
+    "brandId": "flashleap",
+    "planName": "飞跃 (Leap)",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 44.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "flashleap-p3",
+    "brandId": "flashleap",
+    "planName": "瞬移 (Teleport)",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 84.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "flashleap-p4",
+    "brandId": "flashleap",
+    "planName": "跃迁 (Warp)",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 134.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "flashleap-p5",
+    "brandId": "flashleap",
+    "planName": "闪跃年付版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 96.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "globalcloud-p3",
+    "brandId": "globalcloud",
+    "planName": "BGP 智能优化·不限时轻量包",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 100.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "globalcloud-p4",
+    "brandId": "globalcloud",
+    "planName": "BGP 智能优化·不限时标准包",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 360.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "globalcloud-p5",
+    "brandId": "globalcloud",
+    "planName": "BGP 智能优化·不限时大容量包",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 700.0,
+        "currency": "CNY",
+        "billingCycle": "one_time",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "globalcloud-p2",
+    "brandId": "globalcloud",
+    "planName": "轻量版",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 99.0,
+        "currency": "CNY",
+        "billingCycle": "unknown",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "globalcloud-p1",
+    "brandId": "globalcloud",
+    "planName": "独享私人专线节点",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 680.0,
+        "currency": "CNY",
+        "billingCycle": "unknown",
+        "saleStatus": "vendor_reported_unverified",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "shandianshu-entry-yearly-ref",
+    "brandId": "shandianshu",
+    "planName": "入门年付档（基础资料）",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": null,
+        "currency": "CNY",
+        "billingCycle": "yearly_converted_only",
+        "saleStatus": "vendor_reported_partial",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "yunjiexian-entry-yearly-ref",
+    "brandId": "yunjiexian",
+    "planName": "入门年付档（基础资料）",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": null,
+        "currency": "CNY",
+        "billingCycle": "yearly_converted_only",
+        "saleStatus": "vendor_reported_partial",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "liulianyun-entry-yearly-ref",
+    "brandId": "liulianyun",
+    "planName": "入门年付档（基础资料）",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": null,
+        "currency": "CNY",
+        "billingCycle": "yearly_converted_only",
+        "saleStatus": "vendor_reported_partial",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "shenxing-entry-yearly-ref",
+    "brandId": "shenxing",
+    "planName": "入门年付档（基础资料）",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": null,
+        "currency": "CNY",
+        "billingCycle": "yearly_converted_only",
+        "saleStatus": "vendor_reported_partial",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "huanqiuti-entry-yearly-ref",
+    "brandId": "huanqiuti",
+    "planName": "入门年付档（基础资料）",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": null,
+        "currency": "CNY",
+        "billingCycle": "yearly_converted_only",
+        "saleStatus": "vendor_reported_partial",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "tiziyun-entry-yearly-ref",
+    "brandId": "tiziyun",
+    "planName": "入门年付档（基础资料）",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": null,
+        "currency": "CNY",
+        "billingCycle": "yearly_converted_only",
+        "saleStatus": "vendor_reported_partial",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p1",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·拂风",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 20.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p2",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·驭浪",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 50.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p3",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·破晓",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 100.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p4",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·凌霄",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 180.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p5",
+    "brandId": "lingdongcloud",
+    "planName": "灵动云·至尊私人定制",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 620.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p6",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·拂风",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 57.0,
+        "currency": "CNY",
+        "billingCycle": "quarterly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p7",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·驭浪",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 142.5,
+        "currency": "CNY",
+        "billingCycle": "quarterly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p8",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·破晓",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 285.0,
+        "currency": "CNY",
+        "billingCycle": "quarterly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p9",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·凌霄",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 513.0,
+        "currency": "CNY",
+        "billingCycle": "quarterly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p10",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·拂风",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 108.0,
+        "currency": "CNY",
+        "billingCycle": "semiannual",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p11",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·驭浪",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 270.0,
+        "currency": "CNY",
+        "billingCycle": "semiannual",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p12",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·破晓",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 540.0,
+        "currency": "CNY",
+        "billingCycle": "semiannual",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p13",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·凌霄",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 972.0,
+        "currency": "CNY",
+        "billingCycle": "semiannual",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p18",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·穿云",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 99.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p14",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·拂风",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 204.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p15",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·驭浪",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 510.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p16",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·破晓",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 1020.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p17",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·凌霄",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 1836.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p19",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·拂风",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 384.0,
+        "currency": "CNY",
+        "billingCycle": "biennial",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p20",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·驭浪",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 960.0,
+        "currency": "CNY",
+        "billingCycle": "biennial",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p21",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·破晓",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 1920.0,
+        "currency": "CNY",
+        "billingCycle": "biennial",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p22",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·凌霄",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 3456.0,
+        "currency": "CNY",
+        "billingCycle": "biennial",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p23",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·拂风",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 540.0,
+        "currency": "CNY",
+        "billingCycle": "triennial",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p24",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·驭浪",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 1350.0,
+        "currency": "CNY",
+        "billingCycle": "triennial",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p25",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·破晓",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 2700.0,
+        "currency": "CNY",
+        "billingCycle": "triennial",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "lingdongcloud-p26",
+    "brandId": "lingdongcloud",
+    "planName": "灵动·凌霄",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 4860.0,
+        "currency": "CNY",
+        "billingCycle": "triennial",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p5",
+    "brandId": "wavenet",
+    "planName": "浪网 入门",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 30.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p4",
+    "brandId": "wavenet",
+    "planName": "浪网 进阶",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 70.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p1",
+    "brandId": "wavenet",
+    "planName": "浪网 高端",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 120.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p2",
+    "brandId": "wavenet",
+    "planName": "浪网 商业",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 200.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p3",
+    "brandId": "wavenet",
+    "planName": "浪网 定制线路包",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 640.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p9",
+    "brandId": "wavenet",
+    "planName": "浪网 入门",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 85.5,
+        "currency": "CNY",
+        "billingCycle": "quarterly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p8",
+    "brandId": "wavenet",
+    "planName": "浪网 进阶",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 199.5,
+        "currency": "CNY",
+        "billingCycle": "quarterly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p6",
+    "brandId": "wavenet",
+    "planName": "浪网 高端",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 342.0,
+        "currency": "CNY",
+        "billingCycle": "quarterly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p7",
+    "brandId": "wavenet",
+    "planName": "浪网 商业",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 570.0,
+        "currency": "CNY",
+        "billingCycle": "quarterly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p13",
+    "brandId": "wavenet",
+    "planName": "浪网 入门",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 162.0,
+        "currency": "CNY",
+        "billingCycle": "semiannual",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p12",
+    "brandId": "wavenet",
+    "planName": "浪网 进阶",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 378.0,
+        "currency": "CNY",
+        "billingCycle": "semiannual",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p10",
+    "brandId": "wavenet",
+    "planName": "浪网 高端",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 648.0,
+        "currency": "CNY",
+        "billingCycle": "semiannual",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p11",
+    "brandId": "wavenet",
+    "planName": "浪网 商业",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 1080.0,
+        "currency": "CNY",
+        "billingCycle": "semiannual",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p16",
+    "brandId": "wavenet",
+    "planName": "浪网 年付标准",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 119.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p18",
+    "brandId": "wavenet",
+    "planName": "浪网 入门",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 306.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p17",
+    "brandId": "wavenet",
+    "planName": "浪网 进阶",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 714.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p14",
+    "brandId": "wavenet",
+    "planName": "浪网 高端",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 1224.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p15",
+    "brandId": "wavenet",
+    "planName": "浪网 商业",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 2040.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p22",
+    "brandId": "wavenet",
+    "planName": "浪网 入门",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 576.0,
+        "currency": "CNY",
+        "billingCycle": "biennial",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p21",
+    "brandId": "wavenet",
+    "planName": "浪网 进阶",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 1344.0,
+        "currency": "CNY",
+        "billingCycle": "biennial",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p19",
+    "brandId": "wavenet",
+    "planName": "浪网 高端",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 2304.0,
+        "currency": "CNY",
+        "billingCycle": "biennial",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p20",
+    "brandId": "wavenet",
+    "planName": "浪网 商业",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 3840.0,
+        "currency": "CNY",
+        "billingCycle": "biennial",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p26",
+    "brandId": "wavenet",
+    "planName": "浪网 入门",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 810.0,
+        "currency": "CNY",
+        "billingCycle": "triennial",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p25",
+    "brandId": "wavenet",
+    "planName": "浪网 进阶",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 1890.0,
+        "currency": "CNY",
+        "billingCycle": "triennial",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p23",
+    "brandId": "wavenet",
+    "planName": "浪网 高端",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 3240.0,
+        "currency": "CNY",
+        "billingCycle": "triennial",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "wavenet-p24",
+    "brandId": "wavenet",
+    "planName": "浪网 商业",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 5400.0,
+        "currency": "CNY",
+        "billingCycle": "triennial",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "edgenova-p1",
+    "brandId": "edgenova",
+    "planName": "限时月付",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 15.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "edgenova-p2",
+    "brandId": "edgenova",
+    "planName": "极界·标准",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 25.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "edgenova-p3",
+    "brandId": "edgenova",
+    "planName": "极界·进阶",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 50.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "edgenova-p4",
+    "brandId": "edgenova",
+    "planName": "极界·高级",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 100.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "edgenova-p5",
+    "brandId": "edgenova",
+    "planName": "极界·极限",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 200.0,
+        "currency": "CNY",
+        "billingCycle": "monthly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "edgenova-p6",
+    "brandId": "edgenova",
+    "planName": "极界·标准",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 70.0,
+        "currency": "CNY",
+        "billingCycle": "quarterly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "edgenova-p7",
+    "brandId": "edgenova",
+    "planName": "极界·进阶",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 145.0,
+        "currency": "CNY",
+        "billingCycle": "quarterly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "edgenova-p8",
+    "brandId": "edgenova",
+    "planName": "极界·高级",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 290.0,
+        "currency": "CNY",
+        "billingCycle": "quarterly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "edgenova-p9",
+    "brandId": "edgenova",
+    "planName": "极界·极限",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 580.0,
+        "currency": "CNY",
+        "billingCycle": "quarterly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "edgenova-p10",
+    "brandId": "edgenova",
+    "planName": "极界·标准",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 130.0,
+        "currency": "CNY",
+        "billingCycle": "semiannual",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "edgenova-p11",
+    "brandId": "edgenova",
+    "planName": "极界·进阶",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 280.0,
+        "currency": "CNY",
+        "billingCycle": "semiannual",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "edgenova-p12",
+    "brandId": "edgenova",
+    "planName": "极界·高级",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 580.0,
+        "currency": "CNY",
+        "billingCycle": "semiannual",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "edgenova-p13",
+    "brandId": "edgenova",
+    "planName": "极界·极限",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 1150.0,
+        "currency": "CNY",
+        "billingCycle": "semiannual",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "edgenova-p14",
+    "brandId": "edgenova",
+    "planName": "限时年付",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 108.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "edgenova-p15",
+    "brandId": "edgenova",
+    "planName": "极界·标准",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 270.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "edgenova-p16",
+    "brandId": "edgenova",
+    "planName": "极界·进阶",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 570.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "edgenova-p17",
+    "brandId": "edgenova",
+    "planName": "极界·高级",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 1100.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  },
+  {
+    "planId": "edgenova-p18",
+    "brandId": "edgenova",
+    "planName": "极界·极限",
+    "snapshots": [
+      {
+        "observedDate": "2026-12-09",
+        "price": 2300.0,
+        "currency": "CNY",
+        "billingCycle": "yearly",
+        "saleStatus": "historical",
+        "sourceId": "src-brands-v22"
+      }
+    ]
+  }
+]

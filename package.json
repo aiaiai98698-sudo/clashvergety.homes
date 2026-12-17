@@ -1,0 +1,33 @@
+{
+  "name": "clashvergety-homes",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "clash订阅云 (clashvergety.homes) - Clash订阅服务、机场推荐、多设备网络知识、实体云图及消费决策平台",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "ingest": "python3 scripts/ingest-sources.py",
+    "generate:content": "python3 scripts/generate-content.py",
+    "dev": "vitepress dev docs",
+    "check": "tsc --noEmit && node scripts/check-data.mjs",
+    "build": "vitepress build docs && node scripts/postbuild.mjs && npm run search:build",
+    "search:build": "npx pagefind --site docs/.vitepress/dist --force-language zh",
+    "audit": "node scripts/audit-seo.mjs",
+    "audit:content": "node scripts/audit-content.mjs",
+    "test": "node scripts/test-calculators.mjs",
+    "test:browser": "node scripts/test-browser.mjs",
+    "indexnow": "node scripts/indexnow.mjs --dry-run",
+    "preview": "vitepress preview docs"
+  },
+  "dependencies": {
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "pagefind": "^1.3.0",
+    "playwright-core": "^1.51.1",
+    "typescript": "^5.7.3",
+    "vitepress": "^1.6.3"
+  }
+}

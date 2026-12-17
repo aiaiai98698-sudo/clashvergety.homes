@@ -1,0 +1,2710 @@
+{
+  "nodes": [
+    {
+      "id": "dev-windows",
+      "type": "device",
+      "typeLabel": "设备平台",
+      "name": "Windows 电脑",
+      "url": "/devices/windows/",
+      "summary": "桌面主力与办公场景，核心关注系统代理与 TUN 虚拟网卡权限、x64/ARM64 架构及多应用分流。"
+    },
+    {
+      "id": "dev-macos",
+      "type": "device",
+      "typeLabel": "设备平台",
+      "name": "macOS 电脑",
+      "url": "/devices/macos/",
+      "summary": "区分 Apple Silicon (arm64) 与 Intel (x86_64)，关注系统网络扩展权限、开发终端代理变量与多端配置同步。"
+    },
+    {
+      "id": "dev-android",
+      "type": "device",
+      "typeLabel": "设备平台",
+      "name": "Android 手机与平板",
+      "url": "/devices/android/",
+      "summary": "核心关注 arm64-v8a/armeabi-v7a ABI 匹配、Android VPNService 后台保活、按应用分流与移动网络切换。"
+    },
+    {
+      "id": "dev-ios",
+      "type": "device",
+      "typeLabel": "设备平台",
+      "name": "iPhone 与 iPad",
+      "url": "/devices/ios/",
+      "summary": "仅支持官方 App Store 合法获取，需区分商店地区上架、买断与订阅制费用及 iOS NetworkExtension 内存上限。"
+    },
+    {
+      "id": "dev-linux",
+      "type": "device",
+      "typeLabel": "设备平台",
+      "name": "Linux 桌面与终端",
+      "url": "/devices/linux/",
+      "summary": "区分桌面 GUI（DEB/RPM/AppImage）与无头服务器代理，注意 systemd 服务权限、iptables/nftables 与环境变量。"
+    },
+    {
+      "id": "dev-router",
+      "type": "device",
+      "typeLabel": "设备平台",
+      "name": "路由器与家庭网络",
+      "url": "/devices/router/",
+      "summary": "面向 OpenWrt/ImmortalWrt 软路由的全局与家庭多终端覆盖，需核对固件版本、firewall4、CPU 性能与可用闪存。"
+    },
+    {
+      "id": "core-mihomo",
+      "type": "core",
+      "typeLabel": "网络内核",
+      "name": "Mihomo (Clash.Meta)",
+      "url": "/clients/#cores",
+      "summary": "当前桌面与路由 Clash 生态主流开源内核，支持规则分流、Fake-IP/Redir-Host DNS 与现代传输协议。"
+    },
+    {
+      "id": "core-singbox",
+      "type": "core",
+      "typeLabel": "网络内核",
+      "name": "sing-box",
+      "url": "/clients/#cores",
+      "summary": "跨平台通用代理平台内核，采用结构化 JSON 配置，被 Hiddify、Karing、SFA/SFI 及 HomeProxy 广泛采用。"
+    },
+    {
+      "id": "core-xray",
+      "type": "core",
+      "typeLabel": "网络内核",
+      "name": "Xray-core",
+      "url": "/clients/#cores",
+      "summary": "v2rayN 与 v2rayNG 的常用核心之一，支持 VLESS/REALITY 等传输特性，需与机场节点协议参数逐项核对。"
+    },
+    {
+      "id": "proto-vless",
+      "type": "protocol",
+      "typeLabel": "网络协议",
+      "name": "VLESS",
+      "url": "/network/protocols/",
+      "summary": "轻量化无内置加密层协议，通常依赖 TLS/REALITY 提供传输安全，在多家专线与综合机场中普及率较高。"
+    },
+    {
+      "id": "proto-ss",
+      "type": "protocol",
+      "typeLabel": "网络协议",
+      "name": "Shadowsocks",
+      "url": "/network/protocols/",
+      "summary": "经典轻量代理协议，开销低、客户端覆盖极广；在 2026-08-11 批次 16 家测速截图中 14 家采用该协议测试。"
+    },
+    {
+      "id": "proto-trojan",
+      "type": "protocol",
+      "typeLabel": "网络协议",
+      "name": "Trojan",
+      "url": "/network/protocols/",
+      "summary": "直接复用标准 TLS 握手特征，配置相对简洁，常见于稳定型与多客户端兼容机场。"
+    },
+    {
+      "id": "proto-hy2",
+      "type": "protocol",
+      "typeLabel": "网络协议",
+      "name": "Hysteria 2",
+      "url": "/network/protocols/",
+      "summary": "基于 UDP/QUIC 与拥塞控制机制的协议，在高丢包链路环境下表现受关注，但受运营商 UDP QoS 与客户端内核支持制约。"
+    },
+    {
+      "id": "proto-anytls",
+      "type": "protocol",
+      "typeLabel": "网络协议",
+      "name": "AnyTLS",
+      "url": "/network/protocols/",
+      "summary": "面向减少 TLS 特征指纹的新型传输协议，需客户端与内核版本明确支持（光速云 70 节点流媒体测试图中已出现 10 个电信 AnyTLS 节点）。"
+    },
+    {
+      "id": "fmt-clash-yaml",
+      "type": "format",
+      "typeLabel": "订阅格式",
+      "name": "Clash YAML 订阅",
+      "url": "/subscriptions/formats/",
+      "summary": "包含 proxies、proxy-groups 与 rules 的结构化 YAML 配置，适用于 Mihomo/Clash 系客户端；节点字段版本需匹配内核。"
+    },
+    {
+      "id": "fmt-singbox-json",
+      "type": "format",
+      "typeLabel": "订阅格式",
+      "name": "sing-box JSON 订阅",
+      "url": "/subscriptions/formats/",
+      "summary": "面向 sing-box 内核的 JSON 配置结构，规则与入出站定义清晰，但不可直接原样导入老旧 Clash 配置解析器。"
+    },
+    {
+      "id": "fmt-uri",
+      "type": "format",
+      "typeLabel": "订阅格式",
+      "name": "通用节点 URI / Base64",
+      "url": "/subscriptions/formats/",
+      "summary": "由 ss://、vless://、trojan:// 等单节点链接经 Base64 编码组成，适合 v2rayN、v2rayNG、Shadowrocket 等导入。"
+    },
+    {
+      "id": "route-iepl",
+      "type": "route",
+      "typeLabel": "线路架构",
+      "name": "IEPL 国际以太网专线",
+      "url": "/network/routes/",
+      "summary": "运营商级二层点对点以太网专线概念，理论上绕过公网拥塞节点；具体是否真实全段专线及入口带宽以服务商实际交付为准。"
+    },
+    {
+      "id": "route-iplc",
+      "type": "route",
+      "typeLabel": "线路架构",
+      "name": "IPLC 国际专线电路",
+      "url": "/network/routes/",
+      "summary": "传统国际点对点私有电路概念，常用于低延迟跨境传输；名称本身不构成稳定性保证，仍受入口限流与上游负载影响。"
+    },
+    {
+      "id": "route-bgp",
+      "type": "route",
+      "typeLabel": "线路架构",
+      "name": "BGP 多线智能中转",
+      "url": "/network/routes/",
+      "summary": "通过多运营商 BGP 接入入口进行路由调度，改善电信、联通、移动跨网互联体验，成本通常低于全专线。"
+    },
+    {
+      "id": "route-direct",
+      "type": "route",
+      "typeLabel": "线路架构",
+      "name": "公网直连线路",
+      "url": "/network/routes/",
+      "summary": "用户本地网络经公网直连海外落地机房，架构简单且价格偏低，但晚高峰国际出口拥塞风险显著高于专线或中转。"
+    },
+    {
+      "id": "reg-hk",
+      "type": "region",
+      "typeLabel": "节点地区",
+      "name": "香港节点",
+      "url": "/network/regions/",
+      "summary": "物理距离华南最近，延迟通常最低；但部分海外 AI 平台（如 OpenAI/Gemini）对香港 IP 存在地区政策限制。"
+    },
+    {
+      "id": "reg-tw",
+      "type": "region",
+      "typeLabel": "节点地区",
+      "name": "台湾节点",
+      "url": "/network/regions/",
+      "summary": "延迟较低，常用于中文流媒体及部分 AI 服务，具体解锁状态随 IP 类型（商宽/原生/广播）变化。"
+    },
+    {
+      "id": "reg-jp",
+      "type": "region",
+      "typeLabel": "节点地区",
+      "name": "日本节点",
+      "url": "/network/regions/",
+      "summary": "华东与华北接入延迟表现均衡，是 AI 办公、编程开发与日区流媒体的高频节点地区。"
+    },
+    {
+      "id": "reg-sg",
+      "type": "region",
+      "typeLabel": "节点地区",
+      "name": "新加坡节点",
+      "url": "/network/regions/",
+      "summary": "东南亚核心枢纽，在光速云 2026-08-19 实测快照中对 OpenAI、Gemini 与流媒体兼容性较受关注，仍受单节点状态影响。"
+    },
+    {
+      "id": "reg-us",
+      "type": "region",
+      "typeLabel": "节点地区",
+      "name": "美国节点",
+      "url": "/network/regions/",
+      "summary": "跨太平洋物理延迟较高（常见 140–250ms+），但对美区 AI 服务与北美流媒体内容覆盖广泛。"
+    },
+    {
+      "id": "reg-eu",
+      "type": "region",
+      "typeLabel": "节点地区",
+      "name": "欧洲与其他地区节点",
+      "url": "/network/regions/",
+      "summary": "包括英国、德国、法国、土耳其、马来西亚、泰国、巴西等，主要服务于特定区域账号、跨境电商或小众媒体需求。"
+    },
+    {
+      "id": "client-clash-verge-rev",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "Clash Verge Rev",
+      "url": "/clients/clash-verge-rev/",
+      "summary": "Mihomo、Clash YAML、系统代理与TUN"
+    },
+    {
+      "id": "client-v2rayn",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "v2rayN",
+      "url": "/clients/v2rayn/",
+      "summary": "多核心、节点管理与配置格式"
+    },
+    {
+      "id": "client-flclash",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "FlClash",
+      "url": "/clients/flclash/",
+      "summary": "跨平台规则管理与Clash配置"
+    },
+    {
+      "id": "client-clash-nyanpasu",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "Clash Nyanpasu",
+      "url": "/clients/clash-nyanpasu/",
+      "summary": "桌面配置增强、内核与迁移"
+    },
+    {
+      "id": "client-hiddify",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "Hiddify、Hiddify App",
+      "url": "/clients/hiddify/",
+      "summary": "跨平台多协议及配置导入"
+    },
+    {
+      "id": "client-karing",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "Karing",
+      "url": "/clients/karing/",
+      "summary": "多订阅、路由规则与sing-box生态"
+    },
+    {
+      "id": "client-clash-mi",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "Clash Mi",
+      "url": "/clients/clash-mi/",
+      "summary": "跨平台Mihomo与YAML配置"
+    },
+    {
+      "id": "client-clash-party",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "Mihomo Party、Clash Party",
+      "url": "/clients/clash-party/",
+      "summary": "项目更名、配置迁移及覆写"
+    },
+    {
+      "id": "client-v2rayng",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "v2rayNG",
+      "url": "/clients/v2rayng/",
+      "summary": "Android节点管理、Xray与v2fly"
+    },
+    {
+      "id": "client-clash-meta-for-android",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "Clash Meta for Android、CMFA",
+      "url": "/clients/clash-meta-for-android/",
+      "summary": "Android规则配置、VPN权限及订阅"
+    },
+    {
+      "id": "client-nekobox-android",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "NekoBox for Android、NekoBox",
+      "url": "/clients/nekobox-android/",
+      "summary": "历史客户端、维护归档及迁移"
+    },
+    {
+      "id": "client-sing-box-android",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "SFA、sing-box for Android",
+      "url": "/clients/sing-box-android/",
+      "summary": "官方图形客户端与原生配置"
+    },
+    {
+      "id": "client-shadowrocket",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "Shadowrocket、小火箭",
+      "url": "/clients/shadowrocket/",
+      "summary": "Apple设备规则代理、订阅及购买条件"
+    },
+    {
+      "id": "client-stash",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "Stash",
+      "url": "/clients/stash/",
+      "summary": "Clash风格规则、策略组与覆写"
+    },
+    {
+      "id": "client-quantumult-x",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "Quantumult X、圈X、圈 X",
+      "url": "/clients/quantumult-x/",
+      "summary": "规则、请求重写、脚本与DNS"
+    },
+    {
+      "id": "client-surge-ios",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "Surge 5、Surge iOS",
+      "url": "/clients/surge-ios/",
+      "summary": "移动端网络诊断、规则与授权"
+    },
+    {
+      "id": "client-sing-box-ios",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "SFI、sing-box（SFI）",
+      "url": "/clients/sing-box-ios/",
+      "summary": "Apple官方客户端、配置及分发状态"
+    },
+    {
+      "id": "client-streisand",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "Streisand",
+      "url": "/clients/streisand/",
+      "summary": "多协议节点及Apple端版本条件"
+    },
+    {
+      "id": "client-potatso",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "Potatso",
+      "url": "/clients/potatso/",
+      "summary": "协议兼容、产品变化及软件付费"
+    },
+    {
+      "id": "client-oneclick",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "OneClick",
+      "url": "/clients/oneclick/",
+      "summary": "轻量客户端与软件身份辨别"
+    },
+    {
+      "id": "client-surge-mac",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "Surge Mac",
+      "url": "/clients/surge-mac/",
+      "summary": "桌面网络调试、授权及版本迁移"
+    },
+    {
+      "id": "client-sing-box-macos",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "SFM、sing-box for macOS",
+      "url": "/clients/sing-box-macos/",
+      "summary": "Apple原生配置与独立安装包"
+    },
+    {
+      "id": "client-v2raya",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "v2rayA",
+      "url": "/clients/v2raya/",
+      "summary": "Web管理、Linux主机及透明代理"
+    },
+    {
+      "id": "client-sing-box-desktop",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "sing-box for Desktop、SFW、SFL（名称按发行版核实）",
+      "url": "/clients/sing-box-desktop/",
+      "summary": "官方桌面客户端与核心程序区分"
+    },
+    {
+      "id": "client-openclash",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "OpenClash",
+      "url": "/clients/openclash/",
+      "summary": "路由器规则代理与依赖核查"
+    },
+    {
+      "id": "client-passwall2",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "PassWall2、luci-app-passwall2",
+      "url": "/clients/passwall2/",
+      "summary": "LuCI、多核心及访问控制"
+    },
+    {
+      "id": "client-nikki",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "Nikki、luci-app-nikki",
+      "url": "/clients/nikki/",
+      "summary": "Mihomo透明代理与固件前置条件"
+    },
+    {
+      "id": "client-homeproxy",
+      "type": "client",
+      "typeLabel": "代理客户端",
+      "name": "HomeProxy",
+      "url": "/clients/homeproxy/",
+      "summary": "sing-box路由代理、固件与架构"
+    },
+    {
+      "id": "brand-guangsuyun",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "光速云",
+      "url": "/brands/guangsuyun/",
+      "summary": "七档套餐、IEPL/IPLC与Clash订阅；以暮光加速、星岛梦、Roxi；分别比较付款周期、额度及设备条件展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "ev-group-guangsuyun",
+      "type": "evidence",
+      "typeLabel": "实测证据",
+      "name": "光速云原始截图(6张)",
+      "url": "/brands/guangsuyun/#evidence",
+      "summary": "真实原始截图档案，非长期稳定性保证"
+    },
+    {
+      "id": "brand-twilight",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "暮光加速",
+      "url": "/brands/twilight/",
+      "summary": "九档套餐、BGP调度与不限时流量；以光速云、全球云、U1S1；比较20元档、年付及一次性档展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "brand-flycat",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "飞猫云",
+      "url": "/brands/flycat/",
+      "summary": "专属客户端、84元学生版与新手使用；以隐形人、闪跃、灵猫网络；比较登录方式及年付流量展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "ev-group-flycat",
+      "type": "evidence",
+      "typeLabel": "实测证据",
+      "name": "飞猫云原始截图(1张)",
+      "url": "/brands/flycat/#evidence",
+      "summary": "真实原始截图档案，非长期稳定性保证"
+    },
+    {
+      "id": "brand-breezenet",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "微风网络",
+      "url": "/brands/breezenet/",
+      "summary": "详细价格表、清风年付与VLESS；以光速云、快狸、一翻云；比较200GB附近与大流量档展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "ev-group-breezenet",
+      "type": "evidence",
+      "typeLabel": "实测证据",
+      "name": "微风网络原始截图(1张)",
+      "url": "/brands/breezenet/#evidence",
+      "summary": "真实原始截图档案，非长期稳定性保证"
+    },
+    {
+      "id": "brand-dalaoyun",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "大佬云",
+      "url": "/brands/dalaoyun/",
+      "summary": "低预算60GB年付与实际支付核查；以闪电鼠、云界线、榴莲云、环球梯；规格接近，不虚构差异展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "brand-xingdaomeng",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "星岛梦",
+      "url": "/brands/xingdaomeng/",
+      "summary": "九档产品、1倍流量与多设备；以光速云、二猫云、SOGO云；比较一次性档与设备资料展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "ev-group-xingdaomeng",
+      "type": "evidence",
+      "typeLabel": "实测证据",
+      "name": "星岛梦原始截图(1张)",
+      "url": "/brands/xingdaomeng/#evidence",
+      "summary": "真实原始截图档案，非长期稳定性保证"
+    },
+    {
+      "id": "brand-jilianyun",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "极连云",
+      "url": "/brands/jilianyun/",
+      "summary": "18元100GB与光年梯同价位比较；以光年梯；同价多10GB的是光年梯，其他性能不可判定展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "ev-group-jilianyun",
+      "type": "evidence",
+      "typeLabel": "实测证据",
+      "name": "极连云原始截图(1张)",
+      "url": "/brands/jilianyun/#evidence",
+      "summary": "真实原始截图档案，非长期稳定性保证"
+    },
+    {
+      "id": "brand-speedworld",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "速界",
+      "url": "/brands/speedworld/",
+      "summary": "25元150GB、VLESS与AI应用条件；以可信云、飞猫云、星岛梦；比较同价额度及客户端展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "ev-group-speedworld",
+      "type": "evidence",
+      "typeLabel": "实测证据",
+      "name": "速界原始截图(1张)",
+      "url": "/brands/speedworld/#evidence",
+      "summary": "真实原始截图档案，非长期稳定性保证"
+    },
+    {
+      "id": "brand-invisible",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "隐形人",
+      "url": "/brands/invisible/",
+      "summary": "专属客户端、24元144GB与IPLC；以飞猫云、SOGO云、梯子云；重点比较是否提供通用订阅展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "brand-u1s1",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "U1S1",
+      "url": "/brands/u1s1/",
+      "summary": "IPLC、20元120GB与1500GB大流量；以暮光加速、全球云；比较20元与40元档展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "ev-group-u1s1",
+      "type": "evidence",
+      "typeLabel": "实测证据",
+      "name": "U1S1原始截图(1张)",
+      "url": "/brands/u1s1/#evidence",
+      "summary": "真实原始截图档案，非长期稳定性保证"
+    },
+    {
+      "id": "brand-weitu",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "唯兔云",
+      "url": "/brands/weitu/",
+      "summary": "19.9元常规档、限量年付及Trojan；以无忧链接、闪跃、光速云；比较活动限制及固定套餐展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "ev-group-weitu",
+      "type": "evidence",
+      "typeLabel": "实测证据",
+      "name": "唯兔云原始截图(1张)",
+      "url": "/brands/weitu/#evidence",
+      "summary": "真实原始截图档案，非长期稳定性保证"
+    },
+    {
+      "id": "brand-guangnianti",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "光年梯",
+      "url": "/brands/guangnianti/",
+      "summary": "18元110GB、IEPL与VLESS；以极连云；同价多10GB，仅比较名义流量展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "ev-group-guangnianti",
+      "type": "evidence",
+      "typeLabel": "实测证据",
+      "name": "光年梯原始截图(1张)",
+      "url": "/brands/guangnianti/#evidence",
+      "summary": "真实原始截图档案，非长期稳定性保证"
+    },
+    {
+      "id": "brand-kuaili",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "快狸",
+      "url": "/brands/kuaili/",
+      "summary": "15元起、五档月付与第三方订阅限制；以光速云、极连云、小明Cloud；比较通用订阅条件展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "ev-group-kuaili",
+      "type": "evidence",
+      "typeLabel": "实测证据",
+      "name": "快狸原始截图(1张)",
+      "url": "/brands/kuaili/#evidence",
+      "summary": "真实原始截图档案，非长期稳定性保证"
+    },
+    {
+      "id": "brand-ermaoyun",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "二猫云",
+      "url": "/brands/ermaoyun/",
+      "summary": "20元130GB、89元年付与定制客户端；以星岛梦、暮光加速、无忧链接；比较20元附近及一次性展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "ev-group-ermaoyun",
+      "type": "evidence",
+      "typeLabel": "实测证据",
+      "name": "二猫云原始截图(1张)",
+      "url": "/brands/ermaoyun/#evidence",
+      "summary": "真实原始截图档案，非长期稳定性保证"
+    },
+    {
+      "id": "brand-roxi",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "Roxi",
+      "url": "/brands/roxi/",
+      "summary": "VIP/SVIP、免费套餐与设备权益；以光速云、U1S1；比较月度流量、设备及付款总额展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "brand-xiaoming-cloud",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "小明 Cloud",
+      "url": "/brands/xiaoming-cloud/",
+      "summary": "5元600GB与365天总流量；以快狸、光速云；区分月重置和全年总量展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "brand-worryfree",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "无忧链接",
+      "url": "/brands/worryfree/",
+      "summary": "79元MINI、19元月付与专属客户端；以灵猫网络、飞猫云、二猫云；比较入门及年付展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "ev-group-worryfree",
+      "type": "evidence",
+      "typeLabel": "实测证据",
+      "name": "无忧链接原始截图(2张)",
+      "url": "/brands/worryfree/#evidence",
+      "summary": "真实原始截图档案，非长期稳定性保证"
+    },
+    {
+      "id": "brand-firefly",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "Firefly",
+      "url": "/brands/firefly/",
+      "summary": "96元年付、Lite系列与历史多周期产品；以闪跃、飞猫云；比较年付及登录政策展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "brand-yuzoucloud",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "宇宙云",
+      "url": "/brands/yuzoucloud/",
+      "summary": "历史96元年付、节点资料与信息核查；以梯子云、星岛梦；仅作为资料结构参考，不做现行价对比展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "ev-group-yuzoucloud",
+      "type": "evidence",
+      "typeLabel": "实测证据",
+      "name": "宇宙云原始截图(1张)",
+      "url": "/brands/yuzoucloud/#evidence",
+      "summary": "真实原始截图档案，非长期稳定性保证"
+    },
+    {
+      "id": "brand-civetnet",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "灵猫网络",
+      "url": "/brands/civetnet/",
+      "summary": "85元年付、Small/Big与专属客户端；以飞猫云、无忧链接、隐形人；比较年付小包及客户端展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "ev-group-civetnet",
+      "type": "evidence",
+      "typeLabel": "实测证据",
+      "name": "灵猫网络原始截图(1张)",
+      "url": "/brands/civetnet/#evidence",
+      "summary": "真实原始截图档案，非长期稳定性保证"
+    },
+    {
+      "id": "brand-yifanyun",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "一翻云",
+      "url": "/brands/yifanyun/",
+      "summary": "三种协议、20元150GB与多档流量；以U1S1、微风网络、星岛梦；比较流量与协议资料展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "ev-group-yifanyun",
+      "type": "evidence",
+      "typeLabel": "实测证据",
+      "name": "一翻云原始截图(1张)",
+      "url": "/brands/yifanyun/#evidence",
+      "summary": "真实原始截图档案，非长期稳定性保证"
+    },
+    {
+      "id": "brand-sogoyun",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "SOGO云",
+      "url": "/brands/sogoyun/",
+      "summary": "98元年付、九档产品与专属客户端；以可信云、速界、全球云；比较25元档及订阅政策展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "ev-group-sogoyun",
+      "type": "evidence",
+      "typeLabel": "实测证据",
+      "name": "SOGO云原始截图(1张)",
+      "url": "/brands/sogoyun/#evidence",
+      "summary": "真实原始截图档案，非长期稳定性保证"
+    },
+    {
+      "id": "brand-kexinyun",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "可信云",
+      "url": "/brands/kexinyun/",
+      "summary": "25元150GB、第三方客户端与中性证据；以速界、SOGO云；以已知同价规格和订阅政策比较展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "ev-group-kexinyun",
+      "type": "evidence",
+      "typeLabel": "实测证据",
+      "name": "可信云原始截图(1张)",
+      "url": "/brands/kexinyun/#evidence",
+      "summary": "真实原始截图档案，非长期稳定性保证"
+    },
+    {
+      "id": "brand-flashleap",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "闪跃",
+      "url": "/brands/flashleap/",
+      "summary": "24元150GB、96元年付与活动规则；以Firefly、飞猫云、隐形人；比较付款及优惠规则展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "brand-globalcloud",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "全球云",
+      "url": "/brands/globalcloud/",
+      "summary": "Trojan/Shadowsocks、99元年付与多周期；以暮光加速、U1S1；20元档及一次性区别展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "ev-group-globalcloud",
+      "type": "evidence",
+      "typeLabel": "实测证据",
+      "name": "全球云原始截图(1张)",
+      "url": "/brands/globalcloud/#evidence",
+      "summary": "真实原始截图档案，非长期稳定性保证"
+    },
+    {
+      "id": "brand-shandianshu",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "闪电鼠",
+      "url": "/brands/shandianshu/",
+      "summary": "60GB年付折算与季付优惠核对；以大佬云、云界线、榴莲云、环球梯；同规格档位展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "brand-yunjiexian",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "云界线",
+      "url": "/brands/yunjiexian/",
+      "summary": "低价60GB年付与双入口资料；以大佬云、闪电鼠、环球梯；对照同规格及实际权益展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "brand-liulianyun",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "榴莲云",
+      "url": "/brands/liulianyun/",
+      "summary": "低预算年付、协议未知与兼容条件；以大佬云、闪电鼠、云界线、环球梯；重点核对协议展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "brand-shenxing",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "神行加速",
+      "url": "/brands/shenxing/",
+      "summary": "14元年付折算、120GB与新客优惠；以大佬云、梯子云、暮光加速；对照年付折算与实际月付展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "brand-huanqiuti",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "环球梯",
+      "url": "/brands/huanqiuti/",
+      "summary": "60GB低预算年付与原始入口核对；以大佬云、闪电鼠、云界线、榴莲云；按真实条款比较展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "brand-tiziyun",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "梯子云",
+      "url": "/brands/tiziyun/",
+      "summary": "自研客户端与通用订阅双支持、60GB年付；以隐形人、飞猫云、光速云；比较客户端政策展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "brand-lingdongcloud",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "灵动云",
+      "url": "/brands/lingdongcloud/",
+      "summary": "2026年8月历史多周期、流量包与测试摘要；以浪网、边缘节点；仅比较同日期历史记录展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "brand-wavenet",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "浪网",
+      "url": "/brands/wavenet/",
+      "summary": "历史商业2000G、多周期价格及缺失流量；以灵动云、边缘节点；同日历史价格研究展开，不把同价位视为同性能。"
+    },
+    {
+      "id": "brand-edgenova",
+      "type": "brand",
+      "typeLabel": "机场品牌",
+      "name": "边缘节点",
+      "url": "/brands/edgenova/",
+      "summary": "历史极界套餐、限时月付与年付资料；以灵动云、浪网；同日历史价格；不能作为当前价格榜展开，不把同价位视为同性能。"
+    }
+  ],
+  "edges": [
+    {
+      "from": "dev-windows",
+      "to": "client-clash-verge-rev",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-macos",
+      "to": "client-clash-verge-rev",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-linux",
+      "to": "client-clash-verge-rev",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "client-clash-verge-rev",
+      "to": "core-mihomo",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-clash-verge-rev",
+      "to": "fmt-clash-yaml",
+      "relation": "读取订阅格式",
+      "evidence": "Clash YAML 生态"
+    },
+    {
+      "from": "dev-windows",
+      "to": "client-v2rayn",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-macos",
+      "to": "client-v2rayn",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-linux",
+      "to": "client-v2rayn",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "client-v2rayn",
+      "to": "core-singbox",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-v2rayn",
+      "to": "fmt-singbox-json",
+      "relation": "读取订阅格式",
+      "evidence": "sing-box 配置规范"
+    },
+    {
+      "from": "client-v2rayn",
+      "to": "core-xray",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-v2rayn",
+      "to": "fmt-uri",
+      "relation": "读取订阅格式",
+      "evidence": "通用节点 URI"
+    },
+    {
+      "from": "dev-windows",
+      "to": "client-flclash",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-macos",
+      "to": "client-flclash",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-android",
+      "to": "client-flclash",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-linux",
+      "to": "client-flclash",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "client-flclash",
+      "to": "core-mihomo",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-flclash",
+      "to": "fmt-clash-yaml",
+      "relation": "读取订阅格式",
+      "evidence": "Clash YAML 生态"
+    },
+    {
+      "from": "dev-windows",
+      "to": "client-clash-nyanpasu",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-macos",
+      "to": "client-clash-nyanpasu",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-linux",
+      "to": "client-clash-nyanpasu",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "client-clash-nyanpasu",
+      "to": "core-mihomo",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-clash-nyanpasu",
+      "to": "fmt-clash-yaml",
+      "relation": "读取订阅格式",
+      "evidence": "Clash YAML 生态"
+    },
+    {
+      "from": "dev-windows",
+      "to": "client-hiddify",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-macos",
+      "to": "client-hiddify",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-android",
+      "to": "client-hiddify",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-ios",
+      "to": "client-hiddify",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-linux",
+      "to": "client-hiddify",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "client-hiddify",
+      "to": "core-singbox",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-hiddify",
+      "to": "fmt-singbox-json",
+      "relation": "读取订阅格式",
+      "evidence": "sing-box 配置规范"
+    },
+    {
+      "from": "client-hiddify",
+      "to": "core-xray",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-hiddify",
+      "to": "fmt-uri",
+      "relation": "读取订阅格式",
+      "evidence": "通用节点 URI"
+    },
+    {
+      "from": "dev-windows",
+      "to": "client-karing",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-macos",
+      "to": "client-karing",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-android",
+      "to": "client-karing",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-ios",
+      "to": "client-karing",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-linux",
+      "to": "client-karing",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "client-karing",
+      "to": "core-singbox",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-karing",
+      "to": "fmt-singbox-json",
+      "relation": "读取订阅格式",
+      "evidence": "sing-box 配置规范"
+    },
+    {
+      "from": "client-karing",
+      "to": "core-mihomo",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-karing",
+      "to": "fmt-clash-yaml",
+      "relation": "读取订阅格式",
+      "evidence": "Clash YAML 生态"
+    },
+    {
+      "from": "dev-windows",
+      "to": "client-clash-mi",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-macos",
+      "to": "client-clash-mi",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-android",
+      "to": "client-clash-mi",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-ios",
+      "to": "client-clash-mi",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-linux",
+      "to": "client-clash-mi",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "client-clash-mi",
+      "to": "core-mihomo",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-clash-mi",
+      "to": "fmt-clash-yaml",
+      "relation": "读取订阅格式",
+      "evidence": "Clash YAML 生态"
+    },
+    {
+      "from": "dev-windows",
+      "to": "client-clash-party",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-macos",
+      "to": "client-clash-party",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-linux",
+      "to": "client-clash-party",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "client-clash-party",
+      "to": "core-mihomo",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-clash-party",
+      "to": "fmt-clash-yaml",
+      "relation": "读取订阅格式",
+      "evidence": "Clash YAML 生态"
+    },
+    {
+      "from": "dev-android",
+      "to": "client-v2rayng",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "client-v2rayng",
+      "to": "core-xray",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-v2rayng",
+      "to": "fmt-uri",
+      "relation": "读取订阅格式",
+      "evidence": "通用节点 URI"
+    },
+    {
+      "from": "dev-android",
+      "to": "client-clash-meta-for-android",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "client-clash-meta-for-android",
+      "to": "core-mihomo",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-clash-meta-for-android",
+      "to": "fmt-clash-yaml",
+      "relation": "读取订阅格式",
+      "evidence": "Clash YAML 生态"
+    },
+    {
+      "from": "dev-android",
+      "to": "client-nekobox-android",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-android",
+      "to": "client-sing-box-android",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "client-sing-box-android",
+      "to": "core-singbox",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-sing-box-android",
+      "to": "fmt-singbox-json",
+      "relation": "读取订阅格式",
+      "evidence": "sing-box 配置规范"
+    },
+    {
+      "from": "dev-ios",
+      "to": "client-shadowrocket",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-ios",
+      "to": "client-stash",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "client-stash",
+      "to": "core-mihomo",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-stash",
+      "to": "fmt-clash-yaml",
+      "relation": "读取订阅格式",
+      "evidence": "Clash YAML 生态"
+    },
+    {
+      "from": "dev-ios",
+      "to": "client-quantumult-x",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-ios",
+      "to": "client-surge-ios",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-ios",
+      "to": "client-sing-box-ios",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "client-sing-box-ios",
+      "to": "core-singbox",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-sing-box-ios",
+      "to": "fmt-singbox-json",
+      "relation": "读取订阅格式",
+      "evidence": "sing-box 配置规范"
+    },
+    {
+      "from": "dev-ios",
+      "to": "client-streisand",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-ios",
+      "to": "client-potatso",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "client-potatso",
+      "to": "core-mihomo",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-potatso",
+      "to": "fmt-clash-yaml",
+      "relation": "读取订阅格式",
+      "evidence": "Clash YAML 生态"
+    },
+    {
+      "from": "dev-ios",
+      "to": "client-oneclick",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-macos",
+      "to": "client-surge-mac",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-macos",
+      "to": "client-sing-box-macos",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "client-sing-box-macos",
+      "to": "core-singbox",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-sing-box-macos",
+      "to": "fmt-singbox-json",
+      "relation": "读取订阅格式",
+      "evidence": "sing-box 配置规范"
+    },
+    {
+      "from": "dev-windows",
+      "to": "client-v2raya",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-macos",
+      "to": "client-v2raya",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-linux",
+      "to": "client-v2raya",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "client-v2raya",
+      "to": "core-xray",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-v2raya",
+      "to": "fmt-uri",
+      "relation": "读取订阅格式",
+      "evidence": "通用节点 URI"
+    },
+    {
+      "from": "dev-windows",
+      "to": "client-sing-box-desktop",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "dev-linux",
+      "to": "client-sing-box-desktop",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "client-sing-box-desktop",
+      "to": "core-singbox",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-sing-box-desktop",
+      "to": "fmt-singbox-json",
+      "relation": "读取订阅格式",
+      "evidence": "sing-box 配置规范"
+    },
+    {
+      "from": "dev-router",
+      "to": "client-openclash",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "client-openclash",
+      "to": "core-mihomo",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-openclash",
+      "to": "fmt-clash-yaml",
+      "relation": "读取订阅格式",
+      "evidence": "Clash YAML 生态"
+    },
+    {
+      "from": "dev-router",
+      "to": "client-passwall2",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "client-passwall2",
+      "to": "core-singbox",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-passwall2",
+      "to": "fmt-singbox-json",
+      "relation": "读取订阅格式",
+      "evidence": "sing-box 配置规范"
+    },
+    {
+      "from": "client-passwall2",
+      "to": "core-xray",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-passwall2",
+      "to": "fmt-uri",
+      "relation": "读取订阅格式",
+      "evidence": "通用节点 URI"
+    },
+    {
+      "from": "dev-router",
+      "to": "client-nikki",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "client-nikki",
+      "to": "core-mihomo",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-nikki",
+      "to": "fmt-clash-yaml",
+      "relation": "读取订阅格式",
+      "evidence": "Clash YAML 生态"
+    },
+    {
+      "from": "dev-router",
+      "to": "client-homeproxy",
+      "relation": "运行客户端",
+      "evidence": "官方仓库/商店平台记载"
+    },
+    {
+      "from": "client-homeproxy",
+      "to": "core-singbox",
+      "relation": "使用内核",
+      "evidence": "客户端技术文档"
+    },
+    {
+      "from": "client-homeproxy",
+      "to": "fmt-singbox-json",
+      "relation": "读取订阅格式",
+      "evidence": "sing-box 配置规范"
+    },
+    {
+      "from": "core-mihomo",
+      "to": "proto-ss",
+      "relation": "支持协议",
+      "evidence": "内核公开规范"
+    },
+    {
+      "from": "core-mihomo",
+      "to": "proto-vless",
+      "relation": "支持协议",
+      "evidence": "内核公开规范"
+    },
+    {
+      "from": "core-mihomo",
+      "to": "proto-trojan",
+      "relation": "支持协议",
+      "evidence": "内核公开规范"
+    },
+    {
+      "from": "core-mihomo",
+      "to": "proto-hy2",
+      "relation": "支持协议",
+      "evidence": "内核公开规范"
+    },
+    {
+      "from": "core-mihomo",
+      "to": "proto-anytls",
+      "relation": "支持协议",
+      "evidence": "内核公开规范"
+    },
+    {
+      "from": "core-singbox",
+      "to": "proto-ss",
+      "relation": "支持协议",
+      "evidence": "内核公开规范"
+    },
+    {
+      "from": "core-singbox",
+      "to": "proto-vless",
+      "relation": "支持协议",
+      "evidence": "内核公开规范"
+    },
+    {
+      "from": "core-singbox",
+      "to": "proto-trojan",
+      "relation": "支持协议",
+      "evidence": "内核公开规范"
+    },
+    {
+      "from": "core-singbox",
+      "to": "proto-hy2",
+      "relation": "支持协议",
+      "evidence": "内核公开规范"
+    },
+    {
+      "from": "core-xray",
+      "to": "proto-vless",
+      "relation": "支持协议",
+      "evidence": "内核公开规范"
+    },
+    {
+      "from": "core-xray",
+      "to": "proto-ss",
+      "relation": "支持协议",
+      "evidence": "内核公开规范"
+    },
+    {
+      "from": "core-xray",
+      "to": "proto-trojan",
+      "relation": "支持协议",
+      "evidence": "内核公开规范"
+    },
+    {
+      "from": "brand-guangsuyun",
+      "to": "route-iepl",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-guangsuyun",
+      "to": "route-iplc",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-guangsuyun",
+      "to": "proto-vless",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-guangsuyun",
+      "to": "reg-hk",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-guangsuyun",
+      "to": "reg-tw",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-guangsuyun",
+      "to": "reg-jp",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-guangsuyun",
+      "to": "reg-sg",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-guangsuyun",
+      "to": "reg-us",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-guangsuyun",
+      "to": "fmt-clash-yaml",
+      "relation": "资料声明支持",
+      "evidence": "品牌客户端说明（以实际套餐为准）"
+    },
+    {
+      "from": "brand-guangsuyun",
+      "to": "ev-group-guangsuyun",
+      "relation": "关联实测证据",
+      "evidence": "6 张原始截图"
+    },
+    {
+      "from": "brand-twilight",
+      "to": "route-bgp",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-twilight",
+      "to": "reg-hk",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-twilight",
+      "to": "reg-tw",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-twilight",
+      "to": "reg-jp",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-twilight",
+      "to": "reg-sg",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-twilight",
+      "to": "reg-us",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-twilight",
+      "to": "fmt-clash-yaml",
+      "relation": "资料声明支持",
+      "evidence": "品牌客户端说明（以实际套餐为准）"
+    },
+    {
+      "from": "brand-flycat",
+      "to": "reg-hk",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-flycat",
+      "to": "reg-tw",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-flycat",
+      "to": "reg-jp",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-flycat",
+      "to": "reg-sg",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-flycat",
+      "to": "reg-us",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-flycat",
+      "to": "fmt-clash-yaml",
+      "relation": "资料声明支持",
+      "evidence": "品牌客户端说明（以实际套餐为准）"
+    },
+    {
+      "from": "brand-flycat",
+      "to": "ev-group-flycat",
+      "relation": "关联实测证据",
+      "evidence": "1 张原始截图"
+    },
+    {
+      "from": "brand-breezenet",
+      "to": "route-iepl",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-breezenet",
+      "to": "proto-vless",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-breezenet",
+      "to": "reg-hk",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-breezenet",
+      "to": "reg-tw",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-breezenet",
+      "to": "reg-jp",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-breezenet",
+      "to": "reg-sg",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-breezenet",
+      "to": "reg-us",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-breezenet",
+      "to": "ev-group-breezenet",
+      "relation": "关联实测证据",
+      "evidence": "1 张原始截图"
+    },
+    {
+      "from": "brand-dalaoyun",
+      "to": "route-iepl",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-dalaoyun",
+      "to": "proto-vless",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-dalaoyun",
+      "to": "fmt-clash-yaml",
+      "relation": "资料声明支持",
+      "evidence": "品牌客户端说明（以实际套餐为准）"
+    },
+    {
+      "from": "brand-xingdaomeng",
+      "to": "route-iepl",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-xingdaomeng",
+      "to": "reg-hk",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-xingdaomeng",
+      "to": "reg-tw",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-xingdaomeng",
+      "to": "reg-jp",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-xingdaomeng",
+      "to": "reg-sg",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-xingdaomeng",
+      "to": "reg-us",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-xingdaomeng",
+      "to": "fmt-clash-yaml",
+      "relation": "资料声明支持",
+      "evidence": "品牌客户端说明（以实际套餐为准）"
+    },
+    {
+      "from": "brand-xingdaomeng",
+      "to": "ev-group-xingdaomeng",
+      "relation": "关联实测证据",
+      "evidence": "1 张原始截图"
+    },
+    {
+      "from": "brand-jilianyun",
+      "to": "route-iepl",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-jilianyun",
+      "to": "ev-group-jilianyun",
+      "relation": "关联实测证据",
+      "evidence": "1 张原始截图"
+    },
+    {
+      "from": "brand-speedworld",
+      "to": "route-iepl",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-speedworld",
+      "to": "proto-vless",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-speedworld",
+      "to": "fmt-clash-yaml",
+      "relation": "资料声明支持",
+      "evidence": "品牌客户端说明（以实际套餐为准）"
+    },
+    {
+      "from": "brand-speedworld",
+      "to": "ev-group-speedworld",
+      "relation": "关联实测证据",
+      "evidence": "1 张原始截图"
+    },
+    {
+      "from": "brand-invisible",
+      "to": "route-iplc",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-invisible",
+      "to": "route-direct",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-invisible",
+      "to": "reg-hk",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-invisible",
+      "to": "reg-tw",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-invisible",
+      "to": "reg-jp",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-invisible",
+      "to": "reg-sg",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-invisible",
+      "to": "reg-us",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-u1s1",
+      "to": "route-iplc",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-u1s1",
+      "to": "reg-hk",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-u1s1",
+      "to": "reg-tw",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-u1s1",
+      "to": "reg-jp",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-u1s1",
+      "to": "reg-sg",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-u1s1",
+      "to": "reg-us",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-u1s1",
+      "to": "ev-group-u1s1",
+      "relation": "关联实测证据",
+      "evidence": "1 张原始截图"
+    },
+    {
+      "from": "brand-weitu",
+      "to": "route-iplc",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-weitu",
+      "to": "proto-trojan",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-weitu",
+      "to": "reg-hk",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-weitu",
+      "to": "reg-tw",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-weitu",
+      "to": "reg-jp",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-weitu",
+      "to": "reg-sg",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-weitu",
+      "to": "reg-us",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-weitu",
+      "to": "ev-group-weitu",
+      "relation": "关联实测证据",
+      "evidence": "1 张原始截图"
+    },
+    {
+      "from": "brand-guangnianti",
+      "to": "route-iepl",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-guangnianti",
+      "to": "proto-vless",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-guangnianti",
+      "to": "fmt-clash-yaml",
+      "relation": "资料声明支持",
+      "evidence": "品牌客户端说明（以实际套餐为准）"
+    },
+    {
+      "from": "brand-guangnianti",
+      "to": "ev-group-guangnianti",
+      "relation": "关联实测证据",
+      "evidence": "1 张原始截图"
+    },
+    {
+      "from": "brand-kuaili",
+      "to": "proto-vless",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-kuaili",
+      "to": "reg-hk",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-kuaili",
+      "to": "reg-tw",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-kuaili",
+      "to": "reg-jp",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-kuaili",
+      "to": "reg-sg",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-kuaili",
+      "to": "reg-us",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-kuaili",
+      "to": "ev-group-kuaili",
+      "relation": "关联实测证据",
+      "evidence": "1 张原始截图"
+    },
+    {
+      "from": "brand-ermaoyun",
+      "to": "route-iepl",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-ermaoyun",
+      "to": "proto-vless",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-ermaoyun",
+      "to": "reg-hk",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-ermaoyun",
+      "to": "reg-tw",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-ermaoyun",
+      "to": "reg-jp",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-ermaoyun",
+      "to": "reg-sg",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-ermaoyun",
+      "to": "reg-us",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-ermaoyun",
+      "to": "fmt-clash-yaml",
+      "relation": "资料声明支持",
+      "evidence": "品牌客户端说明（以实际套餐为准）"
+    },
+    {
+      "from": "brand-ermaoyun",
+      "to": "ev-group-ermaoyun",
+      "relation": "关联实测证据",
+      "evidence": "1 张原始截图"
+    },
+    {
+      "from": "brand-roxi",
+      "to": "route-iepl",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-roxi",
+      "to": "fmt-clash-yaml",
+      "relation": "资料声明支持",
+      "evidence": "品牌客户端说明（以实际套餐为准）"
+    },
+    {
+      "from": "brand-xiaoming-cloud",
+      "to": "proto-vless",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-xiaoming-cloud",
+      "to": "reg-hk",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-xiaoming-cloud",
+      "to": "reg-tw",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-xiaoming-cloud",
+      "to": "reg-jp",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-xiaoming-cloud",
+      "to": "reg-sg",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-xiaoming-cloud",
+      "to": "reg-us",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-xiaoming-cloud",
+      "to": "fmt-clash-yaml",
+      "relation": "资料声明支持",
+      "evidence": "品牌客户端说明（以实际套餐为准）"
+    },
+    {
+      "from": "brand-worryfree",
+      "to": "route-direct",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-worryfree",
+      "to": "reg-hk",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-worryfree",
+      "to": "reg-tw",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-worryfree",
+      "to": "reg-jp",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-worryfree",
+      "to": "reg-sg",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-worryfree",
+      "to": "reg-us",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-worryfree",
+      "to": "fmt-clash-yaml",
+      "relation": "资料声明支持",
+      "evidence": "品牌客户端说明（以实际套餐为准）"
+    },
+    {
+      "from": "brand-worryfree",
+      "to": "ev-group-worryfree",
+      "relation": "关联实测证据",
+      "evidence": "2 张原始截图"
+    },
+    {
+      "from": "brand-firefly",
+      "to": "route-iplc",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-firefly",
+      "to": "proto-vless",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-firefly",
+      "to": "reg-hk",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-firefly",
+      "to": "reg-tw",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-firefly",
+      "to": "reg-jp",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-firefly",
+      "to": "reg-sg",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-firefly",
+      "to": "reg-us",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-yuzoucloud",
+      "to": "proto-vless",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-yuzoucloud",
+      "to": "ev-group-yuzoucloud",
+      "relation": "关联实测证据",
+      "evidence": "1 张原始截图"
+    },
+    {
+      "from": "brand-civetnet",
+      "to": "reg-hk",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-civetnet",
+      "to": "reg-tw",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-civetnet",
+      "to": "reg-jp",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-civetnet",
+      "to": "reg-sg",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-civetnet",
+      "to": "reg-us",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-civetnet",
+      "to": "ev-group-civetnet",
+      "relation": "关联实测证据",
+      "evidence": "1 张原始截图"
+    },
+    {
+      "from": "brand-yifanyun",
+      "to": "route-iepl",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-yifanyun",
+      "to": "proto-vless",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-yifanyun",
+      "to": "proto-ss",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-yifanyun",
+      "to": "proto-hy2",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-yifanyun",
+      "to": "reg-hk",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-yifanyun",
+      "to": "reg-tw",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-yifanyun",
+      "to": "reg-jp",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-yifanyun",
+      "to": "reg-sg",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-yifanyun",
+      "to": "reg-us",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-yifanyun",
+      "to": "ev-group-yifanyun",
+      "relation": "关联实测证据",
+      "evidence": "1 张原始截图"
+    },
+    {
+      "from": "brand-sogoyun",
+      "to": "route-iepl",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-sogoyun",
+      "to": "route-bgp",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-sogoyun",
+      "to": "proto-vless",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-sogoyun",
+      "to": "reg-hk",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-sogoyun",
+      "to": "reg-tw",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-sogoyun",
+      "to": "reg-jp",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-sogoyun",
+      "to": "reg-sg",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-sogoyun",
+      "to": "reg-us",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-sogoyun",
+      "to": "ev-group-sogoyun",
+      "relation": "关联实测证据",
+      "evidence": "1 张原始截图"
+    },
+    {
+      "from": "brand-kexinyun",
+      "to": "route-iepl",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-kexinyun",
+      "to": "proto-vless",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-kexinyun",
+      "to": "ev-group-kexinyun",
+      "relation": "关联实测证据",
+      "evidence": "1 张原始截图"
+    },
+    {
+      "from": "brand-flashleap",
+      "to": "route-iplc",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-flashleap",
+      "to": "reg-hk",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-flashleap",
+      "to": "reg-tw",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-flashleap",
+      "to": "reg-jp",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-flashleap",
+      "to": "reg-sg",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-flashleap",
+      "to": "reg-us",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-globalcloud",
+      "to": "route-iepl",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-globalcloud",
+      "to": "route-iplc",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-globalcloud",
+      "to": "route-bgp",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-globalcloud",
+      "to": "proto-ss",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-globalcloud",
+      "to": "proto-trojan",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-globalcloud",
+      "to": "reg-hk",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-globalcloud",
+      "to": "reg-tw",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-globalcloud",
+      "to": "reg-jp",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-globalcloud",
+      "to": "reg-sg",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-globalcloud",
+      "to": "reg-us",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-globalcloud",
+      "to": "ev-group-globalcloud",
+      "relation": "关联实测证据",
+      "evidence": "1 张原始截图"
+    },
+    {
+      "from": "brand-shandianshu",
+      "to": "route-iepl",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-shandianshu",
+      "to": "proto-vless",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-shandianshu",
+      "to": "fmt-clash-yaml",
+      "relation": "资料声明支持",
+      "evidence": "品牌客户端说明（以实际套餐为准）"
+    },
+    {
+      "from": "brand-yunjiexian",
+      "to": "route-iepl",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-yunjiexian",
+      "to": "proto-vless",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-yunjiexian",
+      "to": "fmt-clash-yaml",
+      "relation": "资料声明支持",
+      "evidence": "品牌客户端说明（以实际套餐为准）"
+    },
+    {
+      "from": "brand-liulianyun",
+      "to": "route-iepl",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-liulianyun",
+      "to": "fmt-clash-yaml",
+      "relation": "资料声明支持",
+      "evidence": "品牌客户端说明（以实际套餐为准）"
+    },
+    {
+      "from": "brand-shenxing",
+      "to": "route-iepl",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-shenxing",
+      "to": "proto-vless",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-shenxing",
+      "to": "fmt-clash-yaml",
+      "relation": "资料声明支持",
+      "evidence": "品牌客户端说明（以实际套餐为准）"
+    },
+    {
+      "from": "brand-huanqiuti",
+      "to": "route-iepl",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-huanqiuti",
+      "to": "proto-vless",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-huanqiuti",
+      "to": "fmt-clash-yaml",
+      "relation": "资料声明支持",
+      "evidence": "品牌客户端说明（以实际套餐为准）"
+    },
+    {
+      "from": "brand-tiziyun",
+      "to": "route-iepl",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-tiziyun",
+      "to": "proto-vless",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-tiziyun",
+      "to": "reg-hk",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-tiziyun",
+      "to": "reg-tw",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-tiziyun",
+      "to": "reg-jp",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-tiziyun",
+      "to": "reg-sg",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-tiziyun",
+      "to": "reg-us",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-tiziyun",
+      "to": "fmt-clash-yaml",
+      "relation": "资料声明支持",
+      "evidence": "品牌客户端说明（以实际套餐为准）"
+    },
+    {
+      "from": "brand-lingdongcloud",
+      "to": "route-iepl",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-lingdongcloud",
+      "to": "proto-vless",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-lingdongcloud",
+      "to": "proto-trojan",
+      "relation": "资料记载协议",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-lingdongcloud",
+      "to": "reg-tw",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-lingdongcloud",
+      "to": "reg-us",
+      "relation": "资料记载地区",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-wavenet",
+      "to": "route-iepl",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-edgenova",
+      "to": "route-iplc",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    },
+    {
+      "from": "brand-edgenova",
+      "to": "route-direct",
+      "relation": "资料记载线路",
+      "evidence": "品牌原始资料"
+    }
+  ]
+}
